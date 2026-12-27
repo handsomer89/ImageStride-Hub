@@ -1,0 +1,25 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "青橙电影",
+    "values": {
+      "shadows": 10,
+      "contrast": 26,
+      "tint": -21,
+      "temp": -20,
+      "blacks": -9,
+      "highlights": -8,
+      "vibrance": 32,
+      "vignette": 28
+    },
+    "keywords": [
+      "胶片",
+      "电影",
+      "青橙",
+      "复古",
+      "冷调",
+      "调色"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "匀肤留光",
+    "values": {
+      "even": 10,
+      "brighten": 6
+    },
+    "complexion": {
+      "strength": 46,
+      "texture": 66
+    },
+    "portrait": {
+      "neutralGray": 20,
+      "highFrequency": 9
+    },
+    "keywords": [
+      "人像",
+      "肤色",
+      "匀肤",
+      "自然",
+      "肤质肤色",
+      "磨皮"
+    ]
+  }
+}

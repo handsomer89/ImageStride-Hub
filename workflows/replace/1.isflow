@@ -1,0 +1,23 @@
+{
+  "format": "ImageStride Workflow",
+  "version": 1,
+  "workflow": {
+    "name": "局部替换",
+    "mode": "fill",
+    "variant": "turbo",
+    "region": "brush",
+    "prompt": "几朵小白花自然生长在草丛中，花茎下端隐入草叶之间，花瓣的光影和景深与周围草地一致。",
+    "negative": "",
+    "resolution": 1024,
+    "aspect": "3:2",
+    "steps": 25,
+    "cfg": 1,
+    "seed": 42,
+    "random": true,
+    "side": "all",
+    "extend": 25,
+    "feather": 3,
+    "blend": 100,
+    "regionTask": "replace"
+  }
+}

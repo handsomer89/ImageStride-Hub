@@ -1,0 +1,88 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "高感夜宴",
+    "values": {
+      "exposure": 0.25,
+      "highlights": -33,
+      "shadows": 24,
+      "blacks": -7,
+      "vibrance": 12,
+      "saturation": -4,
+      "tint": -3
+    },
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 33,
+      "luminanceDetail": 63,
+      "luminanceContrast": 0,
+      "colorNoise": 45,
+      "colorDetail": 48,
+      "colorSmoothness": 59,
+      "amount": 24,
+      "radius": 0.9,
+      "sharpenDetail": 25,
+      "masking": 68,
+      "texture": 0,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": -10,
+        "lum": 3
+      },
+      {
+        "hue": -3,
+        "sat": -4,
+        "lum": 8
+      },
+      {
+        "hue": -5,
+        "sat": -18,
+        "lum": 2
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "keywords": [
+      "婚礼",
+      "婚宴",
+      "高感",
+      "夜景",
+      "暗光",
+      "婚礼跟拍",
+      "降噪",
+      "HSL",
+      "调色",
+      "混色",
+      "调色细节"
+    ]
+  }
+}

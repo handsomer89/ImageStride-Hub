@@ -1,0 +1,45 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "飞羽留纹",
+    "values": {
+      "highlights": -31,
+      "shadows": 15,
+      "whites": -6,
+      "blacks": -4,
+      "vibrance": 8
+    },
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 19,
+      "luminanceDetail": 77,
+      "luminanceContrast": 0,
+      "colorNoise": 32,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 42,
+      "radius": 0.7,
+      "sharpenDetail": 45,
+      "masking": 68,
+      "texture": 11,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "keywords": [
+      "鸟类",
+      "鸟",
+      "飞鸟",
+      "生态",
+      "动物",
+      "羽毛",
+      "打鸟",
+      "野生动物",
+      "自然生态",
+      "降噪",
+      "调色",
+      "调色细节"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "雪岭留白",
+    "values": {
+      "exposure": 0.26,
+      "temp": -6,
+      "whites": 12,
+      "highlights": -30,
+      "shadows": 9,
+      "contrast": 14,
+      "vibrance": 10
+    },
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 0,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 0,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 0,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 0,
+      "texture": 14,
+      "clarity": 6,
+      "dehaze": 9
+    },
+    "keywords": [
+      "风景",
+      "雪山",
+      "冬季",
+      "雪景",
+      "雪地",
+      "高光",
+      "旅拍",
+      "冷调",
+      "调色",
+      "调色细节"
+    ]
+  }
+}

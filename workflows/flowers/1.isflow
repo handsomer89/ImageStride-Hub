@@ -1,0 +1,22 @@
+{
+  "format": "ImageStride Workflow",
+  "version": 1,
+  "workflow": {
+    "name": "添加花饰",
+    "mode": "insert",
+    "variant": "turbo",
+    "region": "all",
+    "prompt": "一枝带两片绿叶的白色山茶花，花瓣边缘细节清楚，自然柔和的侧光，写实摄影，整枝花完整入镜。",
+    "negative": "",
+    "resolution": 1024,
+    "aspect": "1:1",
+    "steps": 25,
+    "cfg": 1,
+    "seed": 42,
+    "random": true,
+    "side": "all",
+    "extend": 25,
+    "feather": 5,
+    "blend": 100
+  }
+}

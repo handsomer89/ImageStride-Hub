@@ -1,0 +1,30 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "素颜透亮",
+    "values": {
+      "smooth": 18,
+      "even": 28,
+      "brighten": 20
+    },
+    "portrait": {
+      "rosy": 11,
+      "eyesLight": 18,
+      "teeth": 12,
+      "darkCircles": 22,
+      "eyeBags": 20,
+      "irisLight": 12,
+      "lipColor": 11
+    },
+    "keywords": [
+      "人像",
+      "肤色",
+      "素颜",
+      "提亮",
+      "肤质肤色",
+      "磨皮",
+      "匀肤"
+    ]
+  }
+}

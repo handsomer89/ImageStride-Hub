@@ -1,0 +1,30 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "手臂线条",
+    "values": {},
+    "portrait": {
+      "upperArm": 15,
+      "forearm": 9,
+      "upperArmRight": 15,
+      "forearmRight": 9
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "体态",
+      "瘦手臂",
+      "线条",
+      "体型体态",
+      "身形",
+      "液化保护"
+    ]
+  }
+}

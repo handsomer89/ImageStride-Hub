@@ -1,0 +1,190 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "法式香槟",
+    "values": {
+      "temp": 18,
+      "tint": 6,
+      "exposure": 0.11,
+      "highlights": -28,
+      "shadows": 8,
+      "blacks": 4,
+      "grain": 8,
+      "saturation": -14
+    },
+    "finish": {
+      "enabled": true,
+      "strength": 100,
+      "levels": {
+        "rgb": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        },
+        "red": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        },
+        "green": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        },
+        "blue": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        }
+      },
+      "grade": {
+        "shadows": {
+          "hue": 17,
+          "saturation": 8,
+          "luminance": 1
+        },
+        "midtones": {
+          "hue": 30,
+          "saturation": 0,
+          "luminance": 0
+        },
+        "highlights": {
+          "hue": 47,
+          "saturation": 6,
+          "luminance": 0
+        },
+        "global": {
+          "hue": 0,
+          "saturation": 0,
+          "luminance": 0
+        },
+        "balance": 20,
+        "blend": 63
+      },
+      "selective": {
+        "red": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "yellow": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "green": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "cyan": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "blue": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "magenta": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "white": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "neutral": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "black": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "relative": true
+      },
+      "calibration": {
+        "red": {
+          "hue": 0,
+          "saturation": 0
+        },
+        "green": {
+          "hue": 0,
+          "saturation": 0
+        },
+        "blue": {
+          "hue": 0,
+          "saturation": 0
+        },
+        "shadowTint": 0
+      },
+      "post": {
+        "temp": 0,
+        "tint": 0,
+        "exposure": 0,
+        "contrast": 0,
+        "highlights": 0,
+        "shadows": 0,
+        "whites": 0,
+        "blacks": 0,
+        "vibrance": 0,
+        "saturation": 0
+      }
+    },
+    "curves": {
+      "blue": [
+        [
+          0,
+          7
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          184,
+          178
+        ],
+        [
+          255,
+          243
+        ]
+      ]
+    },
+    "keywords": [
+      "婚纱",
+      "婚礼",
+      "法式",
+      "香槟色",
+      "暖调",
+      "颗粒",
+      "调色",
+      "曲线",
+      "后调色"
+    ]
+  }
+}

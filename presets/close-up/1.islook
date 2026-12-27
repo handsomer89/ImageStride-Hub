@@ -1,0 +1,39 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "近景精修",
+    "values": {
+      "even": 10,
+      "brighten": 8
+    },
+    "portrait": {
+      "acne": 58,
+      "spots": 36,
+      "textureKeep": 38,
+      "darkCircles": 19,
+      "teeth": 14,
+      "eyesLight": 17,
+      "frequency": 21
+    },
+    "repair": {
+      "mode": "hybrid",
+      "protect": true
+    },
+    "complexion": {
+      "strength": 49,
+      "texture": 62
+    },
+    "keywords": [
+      "人像",
+      "近景",
+      "特写",
+      "皮肤",
+      "肤质肤色",
+      "磨皮",
+      "匀肤",
+      "祛瑕",
+      "肤色"
+    ]
+  }
+}

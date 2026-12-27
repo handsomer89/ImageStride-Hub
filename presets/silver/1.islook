@@ -1,0 +1,48 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "银盐暗房",
+    "values": {
+      "saturation": -100,
+      "contrast": 29,
+      "highlights": -17,
+      "shadows": 9,
+      "grain": 25,
+      "sharpness": 21
+    },
+    "curves": {
+      "rgb": [
+        [
+          0,
+          4
+        ],
+        [
+          52,
+          43
+        ],
+        [
+          121,
+          128
+        ],
+        [
+          202,
+          209
+        ],
+        [
+          255,
+          249
+        ]
+      ]
+    },
+    "keywords": [
+      "黑白",
+      "胶片",
+      "银盐",
+      "暗房",
+      "颗粒",
+      "调色",
+      "曲线"
+    ]
+  }
+}

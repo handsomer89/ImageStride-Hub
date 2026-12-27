@@ -1,0 +1,27 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "餐桌自然光",
+    "values": {
+      "exposure": 0.21,
+      "temp": 9,
+      "shadows": 16,
+      "highlights": -23,
+      "vibrance": 22,
+      "contrast": 9,
+      "sharpness": 15
+    },
+    "keywords": [
+      "美食",
+      "餐桌",
+      "自然光",
+      "食物",
+      "静物",
+      "窗光",
+      "静物与空间",
+      "暖调",
+      "调色"
+    ]
+  }
+}

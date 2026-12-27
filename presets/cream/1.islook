@@ -1,0 +1,25 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "奶油柔光",
+    "values": {
+      "exposure": 0.32,
+      "blacks": 20,
+      "contrast": -26,
+      "highlights": -25,
+      "temp": 12,
+      "saturation": -15,
+      "smooth": 34,
+      "brighten": 18
+    },
+    "keywords": [
+      "奶油",
+      "人像",
+      "暖调",
+      "柔光",
+      "日系",
+      "清新"
+    ]
+  }
+}

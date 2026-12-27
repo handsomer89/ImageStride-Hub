@@ -1,0 +1,27 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "深色西装",
+    "values": {},
+    "garment": {
+      "range": "dark",
+      "dark": 46,
+      "texture": 19,
+      "neutral": 10,
+      "wrinkles": 31,
+      "dust": 44,
+      "lint": 39
+    },
+    "keywords": [
+      "人像",
+      "男士",
+      "西装",
+      "正装",
+      "深色",
+      "面料",
+      "发丝衣物",
+      "衣物"
+    ]
+  }
+}

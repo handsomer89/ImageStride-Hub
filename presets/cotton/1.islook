@@ -1,0 +1,26 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "棉花云朵",
+    "values": {
+      "exposure": 0.29,
+      "contrast": -13,
+      "highlights": -27,
+      "shadows": 21,
+      "blacks": 9,
+      "temp": 5,
+      "tint": 2,
+      "saturation": -8
+    },
+    "keywords": [
+      "儿童",
+      "新生儿",
+      "柔光",
+      "高调",
+      "儿童与新生儿",
+      "暖调",
+      "调色"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format": "ImageStride Workflow",
+  "version": 1,
+  "workflow": {
+    "name": "道具修复",
+    "mode": "fill",
+    "variant": "turbo",
+    "region": "brush",
+    "prompt": "修复选中道具上的划痕、破口或磨损，根据相邻完好部分还原材质、图案与轮廓，保留反光和接触阴影。",
+    "negative": "",
+    "resolution": 1024,
+    "aspect": "3:2",
+    "steps": 25,
+    "cfg": 1,
+    "seed": 42,
+    "random": true,
+    "side": "all",
+    "extend": 25,
+    "feather": 2,
+    "blend": 100,
+    "regionTask": "restore"
+  }
+}

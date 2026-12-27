@@ -1,0 +1,21 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "自然证件",
+    "values": {
+      "exposure": 0.12,
+      "shadows": 20,
+      "highlights": -20,
+      "contrast": 6,
+      "sharpness": 16
+    },
+    "keywords": [
+      "证件照",
+      "人像",
+      "自然",
+      "肤色",
+      "调色"
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "琥珀夜色",
+    "values": {
+      "exposure": -0.19,
+      "temp": 19,
+      "contrast": 22,
+      "highlights": -31,
+      "shadows": 6,
+      "grain": 24,
+      "vignette": 27
+    },
+    "finish": {
+      "enabled": true,
+      "strength": 100,
+      "levels": {
+        "rgb": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        },
+        "red": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        },
+        "green": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        },
+        "blue": {
+          "black": 0,
+          "gamma": 1,
+          "white": 255,
+          "outputBlack": 0,
+          "outputWhite": 255
+        }
+      },
+      "grade": {
+        "shadows": {
+          "hue": 231,
+          "saturation": 16,
+          "luminance": 1
+        },
+        "midtones": {
+          "hue": 30,
+          "saturation": 0,
+          "luminance": 0
+        },
+        "highlights": {
+          "hue": 35,
+          "saturation": 13,
+          "luminance": 0
+        },
+        "global": {
+          "hue": 0,
+          "saturation": 0,
+          "luminance": 0
+        },
+        "balance": -8,
+        "blend": 63
+      },
+      "selective": {
+        "red": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "yellow": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "green": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "cyan": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "blue": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "magenta": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "white": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "neutral": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "black": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        },
+        "relative": true
+      },
+      "calibration": {
+        "red": {
+          "hue": 0,
+          "saturation": 0
+        },
+        "green": {
+          "hue": 0,
+          "saturation": 0
+        },
+        "blue": {
+          "hue": 0,
+          "saturation": 0
+        },
+        "shadowTint": 0
+      },
+      "post": {
+        "temp": 0,
+        "tint": 0,
+        "exposure": 0,
+        "contrast": 0,
+        "highlights": 0,
+        "shadows": 0,
+        "whites": 0,
+        "blacks": 0,
+        "vibrance": 0,
+        "saturation": 0
+      }
+    },
+    "curves": {
+      "blue": [
+        [
+          0,
+          15
+        ],
+        [
+          75,
+          80
+        ],
+        [
+          154,
+          147
+        ],
+        [
+          255,
+          231
+        ]
+      ],
+      "red": [
+        [
+          0,
+          4
+        ],
+        [
+          98,
+          95
+        ],
+        [
+          197,
+          210
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    "keywords": [
+      "胶片",
+      "夜景",
+      "暖调",
+      "氛围",
+      "颗粒",
+      "调色",
+      "曲线",
+      "后调色"
+    ]
+  }
+}

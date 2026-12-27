@@ -1,0 +1,26 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "原野清风",
+    "values": {
+      "exposure": 0.18,
+      "temp": -12,
+      "tint": -6,
+      "shadows": 20,
+      "contrast": -8,
+      "vibrance": 24,
+      "highlights": -19
+    },
+    "keywords": [
+      "草原",
+      "草地",
+      "户外",
+      "绿色",
+      "清新",
+      "旅拍",
+      "冷调",
+      "调色"
+    ]
+  }
+}

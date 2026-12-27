@@ -1,0 +1,70 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "闪光直出",
+    "values": {
+      "exposure": -0.12,
+      "contrast": 12,
+      "whites": 6,
+      "highlights": -37,
+      "shadows": 11,
+      "blacks": -8,
+      "temp": 4,
+      "sharpness": 8
+    },
+    "mixer": [
+      {
+        "hue": -4,
+        "sat": -7,
+        "lum": 4
+      },
+      {
+        "hue": -2,
+        "sat": -4,
+        "lum": 8
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 9,
+        "sat": -5,
+        "lum": -5
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "keywords": [
+      "婚礼",
+      "闪光灯",
+      "人像",
+      "直出",
+      "婚礼跟拍",
+      "暖调",
+      "HSL",
+      "调色",
+      "混色"
+    ]
+  }
+}

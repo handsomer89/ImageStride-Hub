@@ -1,0 +1,29 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "自然腿型",
+    "values": {},
+    "portrait": {
+      "thigh": 13,
+      "calf": 10,
+      "calfLength": 8
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "体态",
+      "长腿",
+      "腿型",
+      "体型体态",
+      "身形",
+      "液化保护"
+    ]
+  }
+}

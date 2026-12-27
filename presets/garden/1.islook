@@ -1,0 +1,71 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "花园誓言",
+    "values": {
+      "shadows": 20,
+      "blacks": 4,
+      "highlights": -26,
+      "temp": 10,
+      "vibrance": 17,
+      "brighten": 15,
+      "even": 12
+    },
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": -2,
+        "sat": -8,
+        "lum": 10
+      },
+      {
+        "hue": 12,
+        "sat": -9,
+        "lum": 6
+      },
+      {
+        "hue": -14,
+        "sat": -28,
+        "lum": 16
+      },
+      {
+        "hue": -6,
+        "sat": -8,
+        "lum": 11
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "keywords": [
+      "婚纱",
+      "婚礼",
+      "花园",
+      "户外",
+      "人像",
+      "暖调",
+      "匀肤",
+      "HSL",
+      "调色",
+      "混色",
+      "肤色"
+    ]
+  }
+}

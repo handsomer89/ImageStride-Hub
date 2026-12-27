@@ -1,0 +1,86 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "建筑晴空",
+    "values": {
+      "contrast": 13,
+      "highlights": -34,
+      "shadows": 29,
+      "vibrance": 12,
+      "blacks": -8
+    },
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 0,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 0,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 0,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 0,
+      "texture": 8,
+      "clarity": 13,
+      "dehaze": 8
+    },
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": -17,
+        "lum": 6
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 8,
+        "sat": -3,
+        "lum": 1
+      },
+      {
+        "hue": -6,
+        "sat": 8,
+        "lum": -11
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "keywords": [
+      "建筑",
+      "空间",
+      "晴空",
+      "蓝天",
+      "风景",
+      "透亮",
+      "静物与空间",
+      "HSL",
+      "调色",
+      "混色",
+      "调色细节"
+    ]
+  }
+}

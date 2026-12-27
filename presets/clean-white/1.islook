@@ -1,0 +1,50 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "晨雾白纱",
+    "values": {
+      "exposure": 0.32,
+      "highlights": -44,
+      "whites": -8,
+      "blacks": 10,
+      "shadows": 24,
+      "contrast": -16,
+      "tint": 5,
+      "temp": 3,
+      "saturation": -11
+    },
+    "curves": {
+      "rgb": [
+        [
+          0,
+          9
+        ],
+        [
+          56,
+          60
+        ],
+        [
+          148,
+          157
+        ],
+        [
+          221,
+          217
+        ],
+        [
+          255,
+          249
+        ]
+      ]
+    },
+    "keywords": [
+      "婚纱",
+      "婚礼",
+      "白纱",
+      "柔光",
+      "低对比",
+      "高光"
+    ]
+  }
+}

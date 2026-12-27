@@ -1,0 +1,1529 @@
+{
+  "format": "ImageStrideHub",
+  "version": 1,
+  "kind": "preset",
+  "entries": [
+    {
+      "id": "group-portrait",
+      "version": 1,
+      "title": "合照自然精修",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "人像",
+        "合照",
+        "全家福",
+        "婚礼",
+        "肤色",
+        "降噪",
+        "衣物",
+        "补光"
+      ],
+      "description": "调整范围包括基础调色、调色细节、皮肤调整、衣物、光影、智能选区。随软件提供，可在此重新下载。",
+      "sha256": "f2c75ebd7a289a7d0fb20a6284dbc8fe40de9942e9a6c5090368afaf8442427c",
+      "previewSha256": "b780cb7aa3bfb2b7567a4c1e47597a1c71bc9c5145bfd7a3fb026334c30f089f"
+    },
+    {
+      "id": "natural-skin",
+      "version": 1,
+      "title": "轻修留纹",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "人像",
+        "肤色",
+        "自然",
+        "磨皮",
+        "皮肤纹理"
+      ],
+      "description": "调整范围包括皮肤调整。随软件提供，可在此重新下载。",
+      "sha256": "3fd944ae4b67789608e4427b061aea34022b3cfa1ee9bfc946f8a3045f45225e",
+      "previewSha256": "c06449f7ad122ba51854706aa8a71aefc9d0299cb5caf6e0cf7f0fcac0d0eab5"
+    },
+    {
+      "id": "beauty",
+      "version": 1,
+      "title": "人像精修",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "人像",
+        "写真",
+        "肤色",
+        "磨皮",
+        "提亮"
+      ],
+      "description": "调整范围包括基础调色、皮肤调整。随软件提供，可在此重新下载。",
+      "sha256": "015d650060100f63ce95b59736ebcfa97163e46c1ec6d12cb7d28c34f7382b4f",
+      "previewSha256": "ca31eada0b0d0e61cc82e5a6225bfe4fe9bd0028699fa3925bb7f99bc2e8ad34"
+    },
+    {
+      "id": "clean-white",
+      "version": 1,
+      "title": "晨雾白纱",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "婚纱",
+        "婚礼",
+        "白纱",
+        "柔光",
+        "低对比",
+        "高光"
+      ],
+      "description": "调整范围包括基础调色、曲线。随软件提供，可在此重新下载。",
+      "sha256": "a612c99bb5a0686f623368f13b3625811878b2d4c22c73ad6bd64d7a5aa7bc72",
+      "previewSha256": "fb475c9d27c6d812b5f39ba3f5d785b580ea39bb348837632bc8671b019cf80d"
+    },
+    {
+      "id": "warm-sunset",
+      "version": 1,
+      "title": "落日余温",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "日落",
+        "夕阳",
+        "暖调",
+        "逆光",
+        "户外",
+        "旅拍"
+      ],
+      "description": "调整范围包括基础调色。随软件提供，可在此重新下载。",
+      "sha256": "de993ba431782e55b86c0f348b668537e3edc73f164134786cea304ec1dd1b0b",
+      "previewSha256": "46fff92b8cef1d3ccc8dd18d17b5e501a652b7c6017cfbf0720eacd1eff16673"
+    },
+    {
+      "id": "cream",
+      "version": 1,
+      "title": "奶油柔光",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "奶油",
+        "人像",
+        "暖调",
+        "柔光",
+        "日系",
+        "清新"
+      ],
+      "description": "调整范围包括基础调色、皮肤调整。随软件提供，可在此重新下载。",
+      "sha256": "236b3ba0056416f2a728b275ac5d8d554396a3e5e16195c700a48d23c5d3553b",
+      "previewSha256": "8caba65f407a3effb8153f68bd5b528e9daa2ba4a53cf51307660f29e1256d68"
+    },
+    {
+      "id": "black-white",
+      "version": 1,
+      "title": "经典黑白",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "黑白",
+        "单色",
+        "纪实",
+        "街拍",
+        "对比度"
+      ],
+      "description": "调整范围包括基础调色。随软件提供，可在此重新下载。",
+      "sha256": "51c57ec6e7f62de3a9b6834ee71161833b3ab003db7cf00460c09e09122c76d9",
+      "previewSha256": "e322c6ee6d3f356ef6be61edfe7fd9784dc47bb878b0d82a0f957fe2c8a27a69"
+    },
+    {
+      "id": "red-portrait",
+      "version": 1,
+      "title": "红幕双人精修",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "婚礼",
+        "婚宴",
+        "双人",
+        "合照",
+        "红幕",
+        "肤色",
+        "人像",
+        "暖调",
+        "磨皮",
+        "匀肤",
+        "祛瑕",
+        "RAW"
+      ],
+      "description": "调整范围包括基础调色、混色、曲线、调色细节、皮肤调整、五官、身形、衣物、液化保护、光影、智能选区。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "d44dcfb6cd9147db0eb318446c657f6ab364b892aea0015f7b4727687d50e3c5",
+      "previewSha256": "5a48e8646f8651f0824b3e557867c41b6240144880805a029db262c5657348f3"
+    },
+    {
+      "id": "warm-reception",
+      "version": 1,
+      "title": "暖灯婚宴精修",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "婚礼",
+        "婚宴",
+        "暖光",
+        "室内",
+        "肤色",
+        "人像",
+        "冷调",
+        "磨皮",
+        "匀肤",
+        "祛瑕",
+        "降噪",
+        "HSL"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节、皮肤调整、五官、身形、衣物、液化保护、光影、智能选区。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "a6391bccf9c97cc8438df4d322625d730b10421345203b544655a9ae7a06b08e",
+      "previewSha256": "d0d2823daa528fcd95c8252917ef94a81ad7a4d4dfe2222670b84694c840c3f1"
+    },
+    {
+      "id": "night-wedding",
+      "version": 1,
+      "title": "高感婚宴精修",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "婚礼",
+        "婚宴",
+        "高感",
+        "夜景",
+        "降噪",
+        "肤色",
+        "人像",
+        "暖调",
+        "磨皮",
+        "祛瑕",
+        "RAW",
+        "HSL"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节、皮肤调整、五官、身形、衣物、液化保护、光影、智能选区。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "1666f880181590f73f31d5a454cb7c465c2ac937edfb6ad6481c036956e5df8b",
+      "previewSha256": "a4797d20b27ffcc934c298a0cddcf5ba9bb620023807ffe2d531fb5869cb234e"
+    },
+    {
+      "id": "ceremony",
+      "version": 1,
+      "title": "仪式白纱精修",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "婚纱",
+        "婚礼",
+        "白纱",
+        "仪式",
+        "高光",
+        "人像",
+        "磨皮",
+        "匀肤",
+        "祛瑕",
+        "RAW",
+        "降噪",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色、调色细节、皮肤调整、五官、身形、衣物、液化保护、光影、智能选区。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "d32b9fef33cb8f392896826ccba7318fe7b17fa7b69009c7e137a13e3085b30e",
+      "previewSha256": "0512dae126661e933cf8f203fa5f7c4ff6ab0162c48b1d2214624eaad3c21f1c"
+    },
+    {
+      "id": "outdoor-soft",
+      "version": 1,
+      "title": "户外人像柔光",
+      "author": "handsomer89",
+      "category": "一键出片",
+      "tags": [
+        "人像",
+        "外景",
+        "逆光",
+        "柔光",
+        "旅拍",
+        "户外",
+        "暖调",
+        "磨皮",
+        "祛瑕",
+        "降噪",
+        "HSL",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节、皮肤调整、五官、身形、衣物、液化保护、光影、智能选区。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "9292656241b52e9a3e22521f1c86b805f8fcb9d3199bd2ed3ec8c1efa78e62ae",
+      "previewSha256": "f8d746801773dad3957b41a096f6589cc55a679f415d12e29544a61b8c504353"
+    },
+    {
+      "id": "red-wedding",
+      "version": 1,
+      "title": "喜宴正红",
+      "author": "handsomer89",
+      "category": "婚礼跟拍",
+      "tags": [
+        "婚礼",
+        "婚宴",
+        "中式",
+        "红色",
+        "红幕",
+        "婚礼跟拍",
+        "冷调",
+        "HSL",
+        "调色",
+        "混色",
+        "曲线"
+      ],
+      "description": "调整范围包括基础调色、混色、曲线。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "47c2de640fb94392aea6ebe50414a45f367c0e3aa5ceb881bbe393424a480b85",
+      "previewSha256": "0b2e6fcb08330acb5d06ea0127d98d48dc0a2129028b56929cb25a8405ffb4c7"
+    },
+    {
+      "id": "warm-story",
+      "version": 1,
+      "title": "暖灯纪实",
+      "author": "handsomer89",
+      "category": "婚礼跟拍",
+      "tags": [
+        "婚礼",
+        "婚宴",
+        "暖光",
+        "纪实",
+        "婚礼跟拍",
+        "冷调",
+        "HSL",
+        "调色",
+        "混色",
+        "后调色"
+      ],
+      "description": "调整范围包括基础调色、混色、后调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "7113d92414ec3f2d8c979fde9268c38283015bdb66eab2bcd777d9821a5dde41",
+      "previewSha256": "47ca48d796ec6d576b9e7808feffe4c350eed4c5f0ba16d0146b33b71959a999"
+    },
+    {
+      "id": "soft-ceremony",
+      "version": 1,
+      "title": "仪式柔光",
+      "author": "handsomer89",
+      "category": "婚礼跟拍",
+      "tags": [
+        "婚礼",
+        "仪式",
+        "柔光",
+        "白纱",
+        "婚礼跟拍",
+        "人像",
+        "暖调",
+        "磨皮",
+        "匀肤",
+        "调色",
+        "肤色",
+        "光影"
+      ],
+      "description": "调整范围包括基础调色、皮肤调整、光影。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "07fb28eb072b9769759cbc1e73ccc695095423d1eaa15f7a1741780e5a5234b0",
+      "previewSha256": "24da8a9bb36fff482b35cc4567aaa0e154cf1fe95d2a3d524f55f641e6217d34"
+    },
+    {
+      "id": "direct-flash",
+      "version": 1,
+      "title": "闪光直出",
+      "author": "handsomer89",
+      "category": "婚礼跟拍",
+      "tags": [
+        "婚礼",
+        "闪光灯",
+        "人像",
+        "直出",
+        "婚礼跟拍",
+        "暖调",
+        "HSL",
+        "调色",
+        "混色"
+      ],
+      "description": "调整范围包括基础调色、混色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "ed25331385d3af54b8b76969dc6df04bd4bd349b47d1674e24c98c30b41c64f8",
+      "previewSha256": "8615de8290a4c89c7dc1548330edf1f16449dca0406fe68e67abc1aff949b9be"
+    },
+    {
+      "id": "group-fill",
+      "version": 1,
+      "title": "合影补光",
+      "author": "handsomer89",
+      "category": "婚礼跟拍",
+      "tags": [
+        "婚礼",
+        "合照",
+        "合影",
+        "补光",
+        "婚礼跟拍",
+        "调色",
+        "光影"
+      ],
+      "description": "调整范围包括基础调色、光影。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "c122ee78b5076fde1b22806999330dfd8c4f22a709838fb2278c11bdcfa29607",
+      "previewSha256": "6c131f553446e07b0a0db3aa39c14406d5a10523d1cd86a6424c06090fff144c"
+    },
+    {
+      "id": "night-hall",
+      "version": 1,
+      "title": "高感夜宴",
+      "author": "handsomer89",
+      "category": "婚礼跟拍",
+      "tags": [
+        "婚礼",
+        "婚宴",
+        "高感",
+        "夜景",
+        "暗光",
+        "婚礼跟拍",
+        "降噪",
+        "HSL",
+        "调色",
+        "混色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "74f85ad8da8a667be6f41e5bd40456bfaaf09cbb5c81276d228f42c5156f80a5",
+      "previewSha256": "3550ae73cfaf34aa7b1b3bf060bcee9b80cc399511ee70e2cd84a16ef76a01c8"
+    },
+    {
+      "id": "face",
+      "version": 1,
+      "title": "自然脸型",
+      "author": "handsomer89",
+      "category": "脸型五官",
+      "tags": [
+        "人像",
+        "五官",
+        "脸型",
+        "修容",
+        "自然",
+        "脸型五官",
+        "液化保护"
+      ],
+      "description": "调整范围包括五官、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "28b8c35e4c81b01c37c3922a5abfc26136c7f27aab3a526815c0b8398c01904a",
+      "previewSha256": "098199d520948415d2816437ec69820b0fe26f07c6ebfa9a942dca43d54d1479"
+    },
+    {
+      "id": "jaw",
+      "version": 1,
+      "title": "柔和下颌",
+      "author": "handsomer89",
+      "category": "脸型五官",
+      "tags": [
+        "人像",
+        "五官",
+        "下颌",
+        "下巴",
+        "轮廓",
+        "脸型五官",
+        "肤色",
+        "液化保护"
+      ],
+      "description": "调整范围包括皮肤调整、五官、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "364ad499c4dffe034ab2c33e620252ef90cd1c369fdaf28d4549043abe9d5551",
+      "previewSha256": "af8f0d5ceb8535809f033bd64ea9b500a086b0a5fb82f28b274190ab7d69b88e"
+    },
+    {
+      "id": "face-slim",
+      "version": 1,
+      "title": "小脸留神韵",
+      "author": "handsomer89",
+      "category": "脸型五官",
+      "tags": [
+        "人像",
+        "五官",
+        "小脸",
+        "瘦脸",
+        "脸型五官",
+        "液化保护"
+      ],
+      "description": "调整范围包括五官、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "e7d668e0fb484a79972fa994258125a11df19be66f946eae00d2d1c85aaba210",
+      "previewSha256": "5899e3c591c5d510d7adac2121d4851d6b4f4c5a014bb0f2bb42660357bf64a1"
+    },
+    {
+      "id": "eyes",
+      "version": 1,
+      "title": "眉眼有神",
+      "author": "handsomer89",
+      "category": "脸型五官",
+      "tags": [
+        "人像",
+        "五官",
+        "眉眼",
+        "眼睛",
+        "脸型五官",
+        "肤色"
+      ],
+      "description": "调整范围包括皮肤调整、五官。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "ed0968d53b03fd5452a0518f60800e72d6ef152848e7b168a5631185651353c4",
+      "previewSha256": "db7a69cb47618b44f0ed059a176832ca95f871b3c70e6f2b0d389b214728eb74"
+    },
+    {
+      "id": "nose",
+      "version": 1,
+      "title": "鼻翼轻收",
+      "author": "handsomer89",
+      "category": "脸型五官",
+      "tags": [
+        "人像",
+        "五官",
+        "鼻翼",
+        "鼻子",
+        "脸型五官"
+      ],
+      "description": "调整范围包括五官。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "50d0e0021f21a6a2313cfe870503ef4f0f20839c88c2b2c0a2fb509f3f0de0f3",
+      "previewSha256": "0e66bde7df5903b516d9062a9cd88fa2bc848ec8dec303c920ffe558ecfc59b6"
+    },
+    {
+      "id": "smile",
+      "version": 1,
+      "title": "自然微笑",
+      "author": "handsomer89",
+      "category": "脸型五官",
+      "tags": [
+        "人像",
+        "五官",
+        "微笑",
+        "嘴角",
+        "脸型五官",
+        "肤色"
+      ],
+      "description": "调整范围包括皮肤调整、五官。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "8d93193a064d47cf3314b031e76bec94a20bd138abd740729e03a3b4b321d737",
+      "previewSha256": "84f46ed8cbfc6c799c034cc3156668ffc5183dd523d24967c5c2cc88fadc893e"
+    },
+    {
+      "id": "shoulders",
+      "version": 1,
+      "title": "肩颈舒展",
+      "author": "handsomer89",
+      "category": "体型体态",
+      "tags": [
+        "人像",
+        "体态",
+        "肩颈",
+        "脖子",
+        "体型体态",
+        "身形",
+        "液化保护"
+      ],
+      "description": "调整范围包括身形、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "f00f9269fd1520b7887ef35bd1251723f2e313e1dd5f1d67e23db7e08b15d241",
+      "previewSha256": "47f12f3b4a144921039d2983892848826db563d77f1ca33fe1ea87c567ffc68b"
+    },
+    {
+      "id": "upright",
+      "version": 1,
+      "title": "半身挺拔",
+      "author": "handsomer89",
+      "category": "体型体态",
+      "tags": [
+        "人像",
+        "体态",
+        "半身",
+        "姿势",
+        "体型体态",
+        "身形",
+        "液化保护"
+      ],
+      "description": "调整范围包括身形、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "c3026dfff6b38e84975fa48f2eed72d15fe1a53b5b35ed441b1844fab95d503d",
+      "previewSha256": "f73b2aa72c7e98d06b91bc984214600575e3279b208eaee3b623a6710ac2183e"
+    },
+    {
+      "id": "arms",
+      "version": 1,
+      "title": "手臂线条",
+      "author": "handsomer89",
+      "category": "体型体态",
+      "tags": [
+        "人像",
+        "体态",
+        "瘦手臂",
+        "线条",
+        "体型体态",
+        "身形",
+        "液化保护"
+      ],
+      "description": "调整范围包括身形、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "c6e63f6fdda0669cf5492e1f682ffc2f01592ea0e85b9e73365f9f8e04ed8db2",
+      "previewSha256": "1704eb72513acfa1ac935fc9536b172edcba01e3c8fc9f293ae88e0e1b63c46f"
+    },
+    {
+      "id": "waist",
+      "version": 1,
+      "title": "腰身轻收",
+      "author": "handsomer89",
+      "category": "体型体态",
+      "tags": [
+        "人像",
+        "体态",
+        "瘦腰",
+        "腰线",
+        "体型体态",
+        "身形",
+        "液化保护"
+      ],
+      "description": "调整范围包括身形、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "22db0ac48a4b3377d7645d358ca4a081ed22768652e87222d90ddb420f7014ba",
+      "previewSha256": "628e18971276eff16b2ec954929abf2e68c05616823e322580671f5edee719ee"
+    },
+    {
+      "id": "stance",
+      "version": 1,
+      "title": "站姿修长",
+      "author": "handsomer89",
+      "category": "体型体态",
+      "tags": [
+        "人像",
+        "体态",
+        "全身",
+        "站姿",
+        "体型体态",
+        "身形",
+        "液化保护"
+      ],
+      "description": "调整范围包括身形、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "c9af1b06bc7a1cd10ed1008e26f09de76b9095f3b2106280dd6838b9cc48dba3",
+      "previewSha256": "bee8bf84bb71e532330c6e6c8d5a59ede34fae54682aae51264209e0c254677d"
+    },
+    {
+      "id": "legs",
+      "version": 1,
+      "title": "自然腿型",
+      "author": "handsomer89",
+      "category": "体型体态",
+      "tags": [
+        "人像",
+        "体态",
+        "长腿",
+        "腿型",
+        "体型体态",
+        "身形",
+        "液化保护"
+      ],
+      "description": "调整范围包括身形、液化保护。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "a9fd70091751636d1b555d342d7ab7ca8da3678c447193dece7213cbbe24188f",
+      "previewSha256": "c52272e8157d93f1749757a915d547984135e11c160e1add7cad374b1f8cabf5"
+    },
+    {
+      "id": "dress",
+      "version": 1,
+      "title": "白纱透亮",
+      "author": "handsomer89",
+      "category": "发丝衣物",
+      "tags": [
+        "婚礼",
+        "婚纱",
+        "白纱",
+        "礼服",
+        "提亮",
+        "发丝衣物",
+        "衣物"
+      ],
+      "description": "调整范围包括衣物。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "63c58f7617ef52d0b31b2d0e45a5ccaedecb13f6b5afd86d111be200a4add5ca",
+      "previewSha256": "4b5ac0ec536a69111e8773a9bebf5cc7bed74a8602b8cc9c7c6488b8541e7c37"
+    },
+    {
+      "id": "suit",
+      "version": 1,
+      "title": "深色西装",
+      "author": "handsomer89",
+      "category": "发丝衣物",
+      "tags": [
+        "人像",
+        "男士",
+        "西装",
+        "正装",
+        "深色",
+        "面料",
+        "发丝衣物",
+        "衣物"
+      ],
+      "description": "调整范围包括衣物。原图为 AI 生成的练习样片，右图实际套用了本预设。",
+      "sha256": "aec10e79dcdb0a332a6b8fee153c17548471736f0998d9f6c6d3684139a67729",
+      "previewSha256": "4d1fcd0063034fb16a03fc6fd36f4561f14a05d0a81bd2bf4710540943a8984d"
+    },
+    {
+      "id": "attire",
+      "version": 1,
+      "title": "衣物去皱",
+      "author": "handsomer89",
+      "category": "发丝衣物",
+      "tags": [
+        "人像",
+        "衣物",
+        "去皱",
+        "褶皱",
+        "面料",
+        "发丝衣物"
+      ],
+      "description": "调整范围包括衣物。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "9b58d1884578fd3b9571631364475efe5774605eb8e790950b2f0db43ac3ef9d",
+      "previewSha256": "1b57dab4e8c5986f07798b75264ef9f0ea98dc87508507e174fb1205010edef1"
+    },
+    {
+      "id": "hair",
+      "version": 1,
+      "title": "发丝层次",
+      "author": "handsomer89",
+      "category": "发丝衣物",
+      "tags": [
+        "人像",
+        "头发",
+        "发丝",
+        "纹理",
+        "发丝衣物",
+        "智能选区"
+      ],
+      "description": "调整范围包括智能选区。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "3b146e4685153e5c6bfdbb33f4aa84b10574ec1a158aecf710b98345702a2f5a",
+      "previewSha256": "1f0c12a631ec2a8fb7f9a809048e03752705fb3e9d27c507542236cd008f8f7e"
+    },
+    {
+      "id": "clear-skin",
+      "version": 1,
+      "title": "素颜透亮",
+      "author": "handsomer89",
+      "category": "肤质肤色",
+      "tags": [
+        "人像",
+        "肤色",
+        "素颜",
+        "提亮",
+        "肤质肤色",
+        "磨皮",
+        "匀肤"
+      ],
+      "description": "调整范围包括皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "d1f89571221df77d0f12c9a33f66c0a2aeb89e3e00448823464fabab29597828",
+      "previewSha256": "cfca307fac6cf51b5ecaf73b06bf7c6bd576c74dd0b43cbdb40674694a2e3ec4"
+    },
+    {
+      "id": "skin-shine",
+      "version": 1,
+      "title": "控油留亮",
+      "author": "handsomer89",
+      "category": "肤质肤色",
+      "tags": [
+        "人像",
+        "肤色",
+        "控油",
+        "反光",
+        "肤质肤色",
+        "磨皮",
+        "匀肤"
+      ],
+      "description": "调整范围包括皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "032a0c0ad9373f79f3fecfd8d991c647ded062b92da1d63a58d95f95e79b46d2",
+      "previewSha256": "5770f7d05b55ebd46464319c46412cfd48dd923ce09f6d0438c6a154f9148490"
+    },
+    {
+      "id": "expression",
+      "version": 1,
+      "title": "眼神与微笑",
+      "author": "handsomer89",
+      "category": "肤质肤色",
+      "tags": [
+        "人像",
+        "眼神",
+        "眼睛",
+        "微笑",
+        "肤质肤色",
+        "肤色"
+      ],
+      "description": "调整范围包括皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "9dd9fce0d8fb794e873a2d9a2b4b6802ac1d8ea6f55fa031de2a9e1c83143e33",
+      "previewSha256": "95cbafa3770d79e1473ba44a39e858286be516140f5902d1b6ff48acf6945efd"
+    },
+    {
+      "id": "blemish",
+      "version": 1,
+      "title": "自然祛瑕",
+      "author": "handsomer89",
+      "category": "肤质肤色",
+      "tags": [
+        "人像",
+        "皮肤",
+        "祛痘",
+        "祛瑕",
+        "肤质肤色",
+        "匀肤",
+        "肤色"
+      ],
+      "description": "调整范围包括皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "5771b46e1ed608adead9bd297749eb6522707b74c826629c3753125eb176ddaa",
+      "previewSha256": "17c0226934740716ad394a1633c5af6891b96d10b08439ea244daf771a6eacff"
+    },
+    {
+      "id": "even-tone",
+      "version": 1,
+      "title": "匀肤留光",
+      "author": "handsomer89",
+      "category": "肤质肤色",
+      "tags": [
+        "人像",
+        "肤色",
+        "匀肤",
+        "自然",
+        "肤质肤色",
+        "磨皮"
+      ],
+      "description": "调整范围包括皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "ebc92a4c3c15ad722dcf1553f5ac7a809933c26ae8de54959ef64bc48d0a259c",
+      "previewSha256": "1a9e9c5f70c7ad6140ff105014f3c817b678328d14fe2ae086ffbeefac4f0f2f"
+    },
+    {
+      "id": "close-up",
+      "version": 1,
+      "title": "近景精修",
+      "author": "handsomer89",
+      "category": "肤质肤色",
+      "tags": [
+        "人像",
+        "近景",
+        "特写",
+        "皮肤",
+        "肤质肤色",
+        "磨皮",
+        "匀肤",
+        "祛瑕",
+        "肤色"
+      ],
+      "description": "调整范围包括皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "0e144e3d94a8a44fb2efb012bf941e12f457a0f5a5cd63773c785bce99392a09",
+      "previewSha256": "2127194ff185d010bd0c688c7661e9817e6dc2b1ca88ea0c5db8883ac1f30352"
+    },
+    {
+      "id": "garden",
+      "version": 1,
+      "title": "花园誓言",
+      "author": "handsomer89",
+      "category": "婚纱",
+      "tags": [
+        "婚纱",
+        "婚礼",
+        "花园",
+        "户外",
+        "人像",
+        "暖调",
+        "匀肤",
+        "HSL",
+        "调色",
+        "混色",
+        "肤色"
+      ],
+      "description": "调整范围包括基础调色、混色、皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "4ea53d52621cf9da1c119cf7381cb289bee4297469bd3340df2bc3a19ba5ae40",
+      "previewSha256": "7341219be77e1dfc22735d2429338dc626d7ca5c90c57dd3b64a45dbf94298b9"
+    },
+    {
+      "id": "champagne",
+      "version": 1,
+      "title": "法式香槟",
+      "author": "handsomer89",
+      "category": "婚纱",
+      "tags": [
+        "婚纱",
+        "婚礼",
+        "法式",
+        "香槟色",
+        "暖调",
+        "颗粒",
+        "调色",
+        "曲线",
+        "后调色"
+      ],
+      "description": "调整范围包括基础调色、曲线、后调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "1c3616d41171aa03d66bc81154113c2caf1b585c83e4ac6d66f980a1fb2c8bca",
+      "previewSha256": "67d544140a716f56b96dad6d934dc8da7a1f26f796a900a1c1b1f1c96487c6a4"
+    },
+    {
+      "id": "veil",
+      "version": 1,
+      "title": "暮色头纱",
+      "author": "handsomer89",
+      "category": "婚纱",
+      "tags": [
+        "婚礼",
+        "头纱",
+        "黄昏",
+        "逆光",
+        "婚纱",
+        "冷调",
+        "调色",
+        "光影"
+      ],
+      "description": "调整范围包括基础调色、光影。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "633133d8dc8eb3c5105065db79b9b153a5d0d5cdc3ee5e93008837bb0b08c95b",
+      "previewSha256": "232774b69b8aa1c061d30a9865e16f490505ffd2a45e57f73e48b6c3dce762e3"
+    },
+    {
+      "id": "seaside",
+      "version": 1,
+      "title": "海边礼服",
+      "author": "handsomer89",
+      "category": "婚纱",
+      "tags": [
+        "婚纱",
+        "海边",
+        "礼服",
+        "户外",
+        "暖调",
+        "HSL",
+        "调色",
+        "混色"
+      ],
+      "description": "调整范围包括基础调色、混色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "d175377bc184bedacc30304484f668bf440cabf782c2367e330a7160d5c773a0",
+      "previewSha256": "d8a8ff4cb81e01386d6279afb36107f5fb76b47f7af53534c8e879416740d05d"
+    },
+    {
+      "id": "cool-tone",
+      "version": 1,
+      "title": "清冷肖像",
+      "author": "handsomer89",
+      "category": "写真",
+      "tags": [
+        "人像",
+        "写真",
+        "清冷",
+        "冷调",
+        "HSL",
+        "调色",
+        "混色",
+        "后调色"
+      ],
+      "description": "调整范围包括基础调色、混色、后调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "763e3801e6e30e8ccba1a8790431add51f0a61edf80ba494bf446f5b04b5bc6a",
+      "previewSha256": "63115f6601dcfe27f2fdf1e161b93d6a41467945d7e3cedd69d052dc88c77421"
+    },
+    {
+      "id": "warm-tone",
+      "version": 1,
+      "title": "暖棕人像",
+      "author": "handsomer89",
+      "category": "写真",
+      "tags": [
+        "人像",
+        "棕色",
+        "暖调",
+        "写真",
+        "匀肤",
+        "HSL",
+        "调色",
+        "混色",
+        "肤色"
+      ],
+      "description": "调整范围包括基础调色、混色、皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "c587cb14eaad81377ac1fb91053dc3be5ac23a95ddacfdcc58524c018a19bf1d",
+      "previewSha256": "b2db065c5c4f7220b61f73b5123bf38bfc42d54e06e8446126951306da62d09c"
+    },
+    {
+      "id": "afternoon",
+      "version": 1,
+      "title": "窗边午后",
+      "author": "handsomer89",
+      "category": "写真",
+      "tags": [
+        "人像",
+        "室内",
+        "窗光",
+        "自然光",
+        "写真",
+        "暖调",
+        "调色",
+        "光影"
+      ],
+      "description": "调整范围包括基础调色、光影。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "d847ad747f77c8389b77cd35425dae001b3eaf1701e68ebc9f20a9f46f36c2ef",
+      "previewSha256": "08ff5d15638cdfa0144e64263fdd38cbe8ad62bec387eff22515a78afbb7ea7c"
+    },
+    {
+      "id": "field",
+      "version": 1,
+      "title": "原野清风",
+      "author": "handsomer89",
+      "category": "旅拍",
+      "tags": [
+        "草原",
+        "草地",
+        "户外",
+        "绿色",
+        "清新",
+        "旅拍",
+        "冷调",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "ea1d270346748263627498a27e762fd761b330fa5da1e4781d76b865cb577514",
+      "previewSha256": "3c90cd31e91399b42e71fc16ee3ead3ae51679dff3dff65fee371ead174b9b97"
+    },
+    {
+      "id": "soda",
+      "version": 1,
+      "title": "海盐汽水",
+      "author": "handsomer89",
+      "category": "旅拍",
+      "tags": [
+        "夏日",
+        "海边",
+        "蓝色",
+        "清新",
+        "旅拍",
+        "冷调",
+        "HSL",
+        "调色",
+        "混色"
+      ],
+      "description": "调整范围包括基础调色、混色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "ea1912bc0b4b553a62076e95cb12301353f059f14283a49969aeea6af808eb2b",
+      "previewSha256": "4dad197819ecee1d9aa27d8accdfd22b6d22ea3c97a634999bd8ef1f9418f8b3"
+    },
+    {
+      "id": "snowy",
+      "version": 1,
+      "title": "雪岭留白",
+      "author": "handsomer89",
+      "category": "旅拍",
+      "tags": [
+        "风景",
+        "雪山",
+        "冬季",
+        "雪景",
+        "雪地",
+        "高光",
+        "旅拍",
+        "冷调",
+        "调色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、调色细节。原图为 AI 生成的练习样片，右图实际套用了本预设。",
+      "sha256": "c88cd61e6e7657309391a66bbbcc8d2398e5ac827818403074c98e32adb22d96",
+      "previewSha256": "46eb1d4f29537f5bbabe7c050205c2364167a4118eb3ef18d6019cfeb81db945"
+    },
+    {
+      "id": "backlight",
+      "version": 1,
+      "title": "逆光远行",
+      "author": "handsomer89",
+      "category": "旅拍",
+      "tags": [
+        "夕阳",
+        "日落",
+        "逆光",
+        "风光",
+        "户外",
+        "旅拍",
+        "暖调",
+        "调色",
+        "曲线"
+      ],
+      "description": "调整范围包括基础调色、曲线。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "745ab81950c481c90a7729b95aebdbdcc6ae239f99e7996e344b926265554cec",
+      "previewSha256": "72bc9ec32ec85ae51df352d5f02721dc876d2b8ea95457b73fa7cf46e60fdc28"
+    },
+    {
+      "id": "forest",
+      "version": 1,
+      "title": "林间绿意",
+      "author": "handsomer89",
+      "category": "自然生态",
+      "tags": [
+        "风景",
+        "植物",
+        "绿色",
+        "树林",
+        "自然生态",
+        "HSL",
+        "调色",
+        "混色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "3d7084da3a89058a1e8e162fe24ed2ef7a9a9be267d5d7be6f8da567a5061c84",
+      "previewSha256": "f6236d1af059efc4cfcebab5a8720bee06eba09f004285f450514a3eaa9797dd"
+    },
+    {
+      "id": "feather",
+      "version": 1,
+      "title": "飞羽留纹",
+      "author": "handsomer89",
+      "category": "自然生态",
+      "tags": [
+        "鸟类",
+        "鸟",
+        "飞鸟",
+        "生态",
+        "动物",
+        "羽毛",
+        "打鸟",
+        "野生动物",
+        "自然生态",
+        "降噪",
+        "调色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、调色细节。原图为 AI 生成的练习样片，右图实际套用了本预设。",
+      "sha256": "c5dd321c78bd5ac129a49242dac369e0d766215ef187524f91f5201173406e61",
+      "previewSha256": "aa34aa96820e0497f822d9754ebeace17b241597ac1fb8b14fe75325be1d12a8"
+    },
+    {
+      "id": "macro",
+      "version": 1,
+      "title": "花卉微距",
+      "author": "handsomer89",
+      "category": "自然生态",
+      "tags": [
+        "花卉",
+        "鲜花",
+        "微距",
+        "生态",
+        "植物",
+        "自然生态",
+        "HSL",
+        "调色",
+        "混色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "88b2a6f646ecbc91b7add01d61552e8ea16e97deaffa349331f5949959a7ea84",
+      "previewSha256": "8b6eff9e9d5c03e9f296a91b745ec75c5bc8b21b493913d72511e561d29b496f"
+    },
+    {
+      "id": "landscape",
+      "version": 1,
+      "title": "山湖通透",
+      "author": "handsomer89",
+      "category": "自然生态",
+      "tags": [
+        "风景",
+        "山水",
+        "湖泊",
+        "生态",
+        "通透",
+        "自然生态",
+        "冷调",
+        "HSL",
+        "调色",
+        "混色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "0b9b2bdc2cffbce74383a8b0837f7ac0c7ddfd8d45d94116b1c61c078db5b495",
+      "previewSha256": "75178e4f9a29f8715fc03cc1b7a7b71ba124d2b0b005747639e42645ff955ccb"
+    },
+    {
+      "id": "autumn",
+      "version": 1,
+      "title": "初秋胶片",
+      "author": "handsomer89",
+      "category": "胶片",
+      "tags": [
+        "胶片",
+        "秋天",
+        "外景",
+        "怀旧",
+        "暖调",
+        "颗粒",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "52a66c806a1e07f113556959cc9e2450489e48e67d67e061fbe835426cb4b905",
+      "previewSha256": "5fe82ede927a864cdc93aa1c2da96b047877aa5f30c62f4338ba9d17f310a378"
+    },
+    {
+      "id": "teal",
+      "version": 1,
+      "title": "青橙电影",
+      "author": "handsomer89",
+      "category": "胶片",
+      "tags": [
+        "胶片",
+        "电影",
+        "青橙",
+        "复古",
+        "冷调",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "746c1bc540a43b06194ab1ed03ec5a8f5790efbc46d35667b51863b2ce92f5c0",
+      "previewSha256": "67a9ec13cf4a94f3ace3b3469c87885dffec7153f521e5ecf794c9f44861b315"
+    },
+    {
+      "id": "diary",
+      "version": 1,
+      "title": "冷调日记",
+      "author": "handsomer89",
+      "category": "胶片",
+      "tags": [
+        "胶片",
+        "日系",
+        "冷调",
+        "纪实",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "390919b0be1acd83d0d91691dd3aa33debbc703e5b8a5d4503d0a45b9e504b1d",
+      "previewSha256": "ff888dec7a12039ec82e3912882345ac3997a489f51107234b3ff594f8cbd1b6"
+    },
+    {
+      "id": "amber",
+      "version": 1,
+      "title": "琥珀夜色",
+      "author": "handsomer89",
+      "category": "胶片",
+      "tags": [
+        "胶片",
+        "夜景",
+        "暖调",
+        "氛围",
+        "颗粒",
+        "调色",
+        "曲线",
+        "后调色"
+      ],
+      "description": "调整范围包括基础调色、曲线、后调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "abe1849b81b40d3391cebb50de29c6168d20e4846bb5a20f7f898893923f2fbe",
+      "previewSha256": "7fcca679ed73f78ca5b0098ef6dcaeb55f74d54898c57ada6609866f6de035ae"
+    },
+    {
+      "id": "faded",
+      "version": 1,
+      "title": "胶卷褪色",
+      "author": "handsomer89",
+      "category": "胶片",
+      "tags": [
+        "胶片",
+        "复古",
+        "褪色",
+        "怀旧",
+        "暖调",
+        "颗粒",
+        "调色",
+        "曲线"
+      ],
+      "description": "调整范围包括基础调色、曲线。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "a010f4dd36247e6df95166efedaeec390d62d5e7c32137e1b052b6c85d0c8bd4",
+      "previewSha256": "ea4b73e884798bcbb00a77535edd87e68065c1efefc173dc88615818b05a2a84"
+    },
+    {
+      "id": "playground",
+      "version": 1,
+      "title": "晴天游乐场",
+      "author": "handsomer89",
+      "category": "儿童与新生儿",
+      "tags": [
+        "儿童",
+        "亲子",
+        "户外",
+        "晴天",
+        "儿童与新生儿",
+        "暖调",
+        "HSL",
+        "调色",
+        "混色"
+      ],
+      "description": "调整范围包括基础调色、混色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "55416dc9888fecb30d14e1c12ecad04dfab099b863426906b2bf69979d34232d",
+      "previewSha256": "fa29397f2405b5a7fa62ddb7afbc7f1cd50d51f6ae497e98334020e658a359a7"
+    },
+    {
+      "id": "cotton",
+      "version": 1,
+      "title": "棉花云朵",
+      "author": "handsomer89",
+      "category": "儿童与新生儿",
+      "tags": [
+        "儿童",
+        "新生儿",
+        "柔光",
+        "高调",
+        "儿童与新生儿",
+        "暖调",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "5cf268a62b5c26a30798d96ea0b7f52e4b4e6773ea60e32578d864e04f93f023",
+      "previewSha256": "02003f57746c760eccc6cf90bc554b84d39223d5ef30f0f0acf9d5b5c562a55e"
+    },
+    {
+      "id": "nap",
+      "version": 1,
+      "title": "暖阳午睡",
+      "author": "handsomer89",
+      "category": "儿童与新生儿",
+      "tags": [
+        "儿童",
+        "新生儿",
+        "暖光",
+        "室内",
+        "儿童与新生儿",
+        "暖调",
+        "HSL",
+        "调色",
+        "混色"
+      ],
+      "description": "调整范围包括基础调色、混色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "38e6cf5566c2fca0697247f20a067ad722a64bf81f75e8c1a557bee91bcc9d33",
+      "previewSha256": "a8f617a0376b3d52be919137be05a3920268d4796f6d44ec813c79cbdc24d00c"
+    },
+    {
+      "id": "candy",
+      "version": 1,
+      "title": "糖果日记",
+      "author": "handsomer89",
+      "category": "儿童与新生儿",
+      "tags": [
+        "儿童",
+        "亲子",
+        "明快",
+        "色彩",
+        "儿童与新生儿",
+        "冷调",
+        "调色",
+        "曲线"
+      ],
+      "description": "调整范围包括基础调色、曲线。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "8106ee5f5f904820890ebd56b57f3e1d8eb27fbc172701dd7d7cf334c21d62e6",
+      "previewSha256": "bf6972df35a0e66ff8e72ff7c4853e29bc50346f85ba46fed1b7c582e3841644"
+    },
+    {
+      "id": "id-natural",
+      "version": 1,
+      "title": "自然证件",
+      "author": "handsomer89",
+      "category": "证件照",
+      "tags": [
+        "证件照",
+        "人像",
+        "自然",
+        "肤色",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "987387f06aaae3e125507b764ab67c5990c29e02bdafc7a87f3429484c20a939",
+      "previewSha256": "4209eb92412c0849328672f8071870f20afc8e8064cd6c6ea7b2b58b2650fc73"
+    },
+    {
+      "id": "id-white",
+      "version": 1,
+      "title": "白底证件",
+      "author": "handsomer89",
+      "category": "证件照",
+      "tags": [
+        "证件照",
+        "白底",
+        "换背景",
+        "白色",
+        "抠图",
+        "换底",
+        "调色",
+        "背景"
+      ],
+      "description": "调整范围包括基础调色、背景。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "4436574575b77e2efc8bcbe3fc1b42205fcc9cb8cbfa00afef8a8dd1a2140654",
+      "previewSha256": "d7211e607f623bfba61e04e0bf7f57b4b77104a43d571056ab6cac0824f1d0c7"
+    },
+    {
+      "id": "id-blue",
+      "version": 1,
+      "title": "蓝底证件",
+      "author": "handsomer89",
+      "category": "证件照",
+      "tags": [
+        "证件照",
+        "蓝底",
+        "换背景",
+        "蓝色",
+        "抠图",
+        "换底",
+        "调色",
+        "背景"
+      ],
+      "description": "调整范围包括基础调色、背景。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "54107a1c094496c2fb1b13f213a822d054d4901783014932eab068eaf3a140c3",
+      "previewSha256": "8343228236d0f480fcf79ad6c0c7f04d999a6d7b35e78e97ea431f392aa4ce9e"
+    },
+    {
+      "id": "id-red",
+      "version": 1,
+      "title": "红底证件",
+      "author": "handsomer89",
+      "category": "证件照",
+      "tags": [
+        "证件照",
+        "红底",
+        "换背景",
+        "红色",
+        "抠图",
+        "换底",
+        "调色",
+        "背景"
+      ],
+      "description": "调整范围包括基础调色、背景。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "f88a469d3a61c5438e640a8127ca7630f9f32ac9c2349fa99184c1fc4fb12f40",
+      "previewSha256": "51ab2d03418a8973221eafcb1163088e13f0b51315a0e7ecc9402bf7b3e5e13a"
+    },
+    {
+      "id": "family",
+      "version": 1,
+      "title": "团圆暖意",
+      "author": "handsomer89",
+      "category": "全家福",
+      "tags": [
+        "合照",
+        "合影",
+        "全家福",
+        "暖调",
+        "人像",
+        "匀肤",
+        "HSL",
+        "调色",
+        "混色",
+        "肤色"
+      ],
+      "description": "调整范围包括基础调色、混色、皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "58aff753f82cabcf8494cd7c72a74282753424783b6ad2a3cfc95c0d10bb4f16",
+      "previewSha256": "50ba136e312c98bea923834dd8e8c06fd13088cfe5fd99455880a250c95da83a"
+    },
+    {
+      "id": "hall",
+      "version": 1,
+      "title": "礼堂合照",
+      "author": "handsomer89",
+      "category": "全家福",
+      "tags": [
+        "合照",
+        "合影",
+        "全家福",
+        "室内",
+        "礼堂",
+        "人像",
+        "冷调",
+        "匀肤",
+        "调色",
+        "肤色"
+      ],
+      "description": "调整范围包括基础调色、皮肤调整。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "64f8058841b884b73b304c81c9bdcb7a639486a83b23652b2cca8b6a825be55c",
+      "previewSha256": "271bee02c59278aa41dc50954b79af0b368f8cc097381c15910ebc8cffb2758d"
+    },
+    {
+      "id": "silver",
+      "version": 1,
+      "title": "银盐暗房",
+      "author": "handsomer89",
+      "category": "黑白",
+      "tags": [
+        "黑白",
+        "胶片",
+        "银盐",
+        "暗房",
+        "颗粒",
+        "调色",
+        "曲线"
+      ],
+      "description": "调整范围包括基础调色、曲线。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "8c921ea5c20d00175c44a5900fee9d7b3c54510cc87af918b75528798bf964d4",
+      "previewSha256": "85f39df8a87be48493aaff065b0173695c0f72d1025ec4088c5ee0b119a5e404"
+    },
+    {
+      "id": "high-key",
+      "version": 1,
+      "title": "高调灰阶",
+      "author": "handsomer89",
+      "category": "黑白",
+      "tags": [
+        "黑白",
+        "高调",
+        "单色",
+        "灰阶",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "731a73ddc39d308adea3ca66687f4febf0c3bc02354ffab0d0fa2980d570d3c4",
+      "previewSha256": "78c45099de14d70c4107beafd2c2119539ba36f3f47674d6233c2aceb6cbaae4"
+    },
+    {
+      "id": "silhouette",
+      "version": 1,
+      "title": "舞台剪影",
+      "author": "handsomer89",
+      "category": "黑白",
+      "tags": [
+        "黑白",
+        "舞台",
+        "剪影",
+        "逆光",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。图示取自练习样片，仅应用可识别的项目。",
+      "sha256": "dd4de5701e11ffa919c79ed4116fd33cad56f9e7de06b49464054a1966e81e4f",
+      "previewSha256": "b620af978cd6950ad467875b5fd26673acc38bd6d44d3ee61b5179a32bb6a8ca"
+    },
+    {
+      "id": "table",
+      "version": 1,
+      "title": "餐桌自然光",
+      "author": "handsomer89",
+      "category": "静物与空间",
+      "tags": [
+        "美食",
+        "餐桌",
+        "自然光",
+        "食物",
+        "静物",
+        "窗光",
+        "静物与空间",
+        "暖调",
+        "调色"
+      ],
+      "description": "调整范围包括基础调色。原图为 AI 生成的练习样片，右图实际套用了本预设。",
+      "sha256": "c2ce6f710a02cc397ac56c0e33aed754dc634374e4e1be04842aa4bb2aad28c3",
+      "previewSha256": "9472263e7f5a90eef46d26a6925503c0dfa05ce25f5d92948033dffa41f57ad7"
+    },
+    {
+      "id": "product",
+      "version": 1,
+      "title": "商品本色",
+      "author": "handsomer89",
+      "category": "静物与空间",
+      "tags": [
+        "商品",
+        "电商",
+        "静物",
+        "产品",
+        "原色",
+        "静物与空间",
+        "调色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、调色细节。原图为 AI 生成的练习样片，右图实际套用了本预设。",
+      "sha256": "aebd5a5cc94de926979048b7dcd16783d768fd954cb0f41ae639cf6fe5714fa7",
+      "previewSha256": "61094f5b02fee3a3c03b907e9101bba2d1dc3c23331ccda77c17c4f69c33edd3"
+    },
+    {
+      "id": "facade",
+      "version": 1,
+      "title": "建筑晴空",
+      "author": "handsomer89",
+      "category": "静物与空间",
+      "tags": [
+        "建筑",
+        "空间",
+        "晴空",
+        "蓝天",
+        "风景",
+        "透亮",
+        "静物与空间",
+        "HSL",
+        "调色",
+        "混色",
+        "调色细节"
+      ],
+      "description": "调整范围包括基础调色、混色、调色细节。原图为 AI 生成的练习样片，右图实际套用了本预设。",
+      "sha256": "638a52a4a7216b90a7dd69055d766fe2658f910a4cfe96943762d834275bc1d7",
+      "previewSha256": "fca40871078fd1f79bd2f642619b463c7487d79e9ba548fae49e012f052824d8"
+    }
+  ]
+}

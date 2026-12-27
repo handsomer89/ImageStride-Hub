@@ -1,0 +1,41 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "商品本色",
+    "values": {
+      "exposure": 0.12,
+      "highlights": -21,
+      "shadows": 12,
+      "whites": 8,
+      "blacks": -7
+    },
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 0,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 0,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 39,
+      "radius": 0.8,
+      "sharpenDetail": 25,
+      "masking": 45,
+      "texture": 15,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "keywords": [
+      "商品",
+      "电商",
+      "静物",
+      "产品",
+      "原色",
+      "静物与空间",
+      "调色",
+      "调色细节"
+    ]
+  }
+}

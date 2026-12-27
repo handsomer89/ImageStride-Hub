@@ -1,0 +1,20 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "鼻翼轻收",
+    "values": {},
+    "portrait": {
+      "noseWidth": 14,
+      "noseTip": -6,
+      "noseBridge": -5
+    },
+    "keywords": [
+      "人像",
+      "五官",
+      "鼻翼",
+      "鼻子",
+      "脸型五官"
+    ]
+  }
+}

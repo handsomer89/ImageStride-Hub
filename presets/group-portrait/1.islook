@@ -1,0 +1,110 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "合照自然精修",
+    "values": {
+      "exposure": 0.18,
+      "highlights": -20,
+      "shadows": 18,
+      "blacks": -3,
+      "vibrance": 6,
+      "even": 7,
+      "brighten": 4
+    },
+    "softExposure": true,
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 15,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 25,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 22,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 69,
+      "texture": 0,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "portrait": {
+      "skinBalance": 21,
+      "skinRedness": 18,
+      "skinYellow": 12,
+      "skinLift": 14,
+      "acne": 23,
+      "spots": 9,
+      "textureKeep": 72,
+      "frequency": 14,
+      "highFrequency": 7,
+      "darkCircles": 11,
+      "oilControl": 14,
+      "eyesLight": 8,
+      "toothTone": 8
+    },
+    "repair": {
+      "mode": "classic",
+      "protect": true
+    },
+    "semantic": [
+      {
+        "exposure": 0.05,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 4,
+        "saturation": -2,
+        "opacity": 66,
+        "feather": 12,
+        "bits": 2,
+        "invert": false,
+        "enabled": true,
+        "hairTexture": 28,
+        "hairGloss": 22
+      }
+    ],
+    "garment": {
+      "neutral": 17,
+      "white": 11,
+      "dark": 11,
+      "wrinkles": 19,
+      "texture": 9
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 13,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "fill",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -112,
+          "elevation": 76,
+          "intensity": 75,
+          "radius": 81,
+          "softness": 90,
+          "shadows": 14,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "人像",
+      "合照",
+      "全家福",
+      "婚礼",
+      "肤色",
+      "降噪",
+      "衣物",
+      "补光"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "发丝层次",
+    "values": {},
+    "semantic": [
+      {
+        "exposure": 0.15,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 13,
+        "saturation": -8,
+        "opacity": 66,
+        "feather": 12,
+        "bits": 2,
+        "invert": false,
+        "enabled": true,
+        "hairTexture": 28,
+        "hairGloss": 22
+      }
+    ],
+    "keywords": [
+      "人像",
+      "头发",
+      "发丝",
+      "纹理",
+      "发丝衣物",
+      "智能选区"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "肩颈舒展",
+    "values": {},
+    "portrait": {
+      "shoulderLift": 17,
+      "neckLength": 10,
+      "neckWidth": 7,
+      "neckWidthRight": 7,
+      "shoulderLiftRight": 17
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "体态",
+      "肩颈",
+      "脖子",
+      "体型体态",
+      "身形",
+      "液化保护"
+    ]
+  }
+}

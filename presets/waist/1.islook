@@ -1,0 +1,29 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "腰身轻收",
+    "values": {},
+    "portrait": {
+      "waist": 18,
+      "waistLength": 8,
+      "slimBody": 6
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "体态",
+      "瘦腰",
+      "腰线",
+      "体型体态",
+      "身形",
+      "液化保护"
+    ]
+  }
+}

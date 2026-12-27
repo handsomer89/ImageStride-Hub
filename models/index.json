@@ -1,0 +1,254 @@
+{
+  "format": "ImageStrideHub",
+  "version": 1,
+  "kind": "model",
+  "entries": [
+    {
+      "id": "face",
+      "version": 1,
+      "title": "面部精修",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "Face Landmarker"
+      ],
+      "description": "Face Landmarker · 3.6 MiB。定位五官和脸部轮廓，支持单人精修和分侧调整。",
+      "modelId": "face"
+    },
+    {
+      "id": "sface",
+      "version": 1,
+      "title": "跨照片人物匹配",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "OpenCV SFace"
+      ],
+      "description": "OpenCV SFace · 36.9 MiB。在本机查找同一人物，确认后按人同步。人脸特征仅在本次任务中使用。",
+      "modelId": "sface"
+    },
+    {
+      "id": "yunet",
+      "version": 1,
+      "title": "合照增强",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "OpenCV YuNet"
+      ],
+      "description": "OpenCV YuNet · 0.2 MiB。先搜索小脸，再逐个放大定位。适合多人合影和远景。",
+      "modelId": "yunet"
+    },
+    {
+      "id": "pose-lite",
+      "version": 1,
+      "title": "全身美型 · 轻量",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "BlazePose Lite"
+      ],
+      "description": "BlazePose Lite · 5.5 MiB。识别 33 个姿态点，适合预览和批量处理。",
+      "modelId": "pose-lite"
+    },
+    {
+      "id": "pose-heavy",
+      "version": 1,
+      "title": "全身美型 · 精细",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "BlazePose Heavy"
+      ],
+      "description": "BlazePose Heavy · 29.2 MiB。使用更大的姿态网络。与轻量版可二选一，适合精修。",
+      "modelId": "pose-heavy"
+    },
+    {
+      "id": "segment",
+      "version": 1,
+      "title": "智能选区",
+      "author": "handsomer89",
+      "category": "选区与背景",
+      "tags": [
+        "选区与背景",
+        "Selfie Multiclass"
+      ],
+      "description": "Selfie Multiclass · 15.6 MiB。分开选择脸部、身体皮肤、头发、衣服、配饰和背景。",
+      "modelId": "segment"
+    },
+    {
+      "id": "sam-encoder",
+      "version": 1,
+      "title": "点击选物 · 编码器",
+      "author": "handsomer89",
+      "category": "选区与背景",
+      "tags": [
+        "选区与背景",
+        "SAM 2.1 Hiera Small"
+      ],
+      "description": "SAM 2.1 Hiera Small · 131.6 MiB。提取照片特征。与解码器配套使用，两份合计 147.4 MiB。",
+      "modelId": "sam-encoder"
+    },
+    {
+      "id": "sam-decoder",
+      "version": 1,
+      "title": "点击选物 · 解码器",
+      "author": "handsomer89",
+      "category": "选区与背景",
+      "tags": [
+        "选区与背景",
+        "SAM 2.1 Hiera Small"
+      ],
+      "description": "SAM 2.1 Hiera Small · 15.7 MiB。根据点击位置圈出物体，支持加选和减选。需要配套的编码器。",
+      "modelId": "sam-decoder"
+    },
+    {
+      "id": "depth-full",
+      "version": 1,
+      "title": "场景深度 · 全精度",
+      "author": "handsomer89",
+      "category": "光影与景深",
+      "tags": [
+        "光影与景深",
+        "Depth Anything V2 Small · FP32"
+      ],
+      "description": "Depth Anything V2 Small · FP32 · 94.5 MiB。保留完整计算精度，适合多灯重塑、景深分析与精细边缘。",
+      "modelId": "depth-full"
+    },
+    {
+      "id": "depth",
+      "version": 1,
+      "title": "场景深度 · 轻量",
+      "author": "handsomer89",
+      "category": "光影与景深",
+      "tags": [
+        "光影与景深",
+        "Depth Anything V2 Small · FP16"
+      ],
+      "description": "Depth Anything V2 Small · FP16 · 47.3 MiB。估计画面远近与表面起伏，用于立体打光、光影重塑与景深虚化。",
+      "modelId": "depth"
+    },
+    {
+      "id": "matte",
+      "version": 1,
+      "title": "精细抠图",
+      "author": "handsomer89",
+      "category": "选区与背景",
+      "tags": [
+        "选区与背景",
+        "MODNet"
+      ],
+      "description": "MODNet · 24.7 MiB。计算发丝和人物边缘透明度，用于换底色和透明 PNG。",
+      "modelId": "matte"
+    },
+    {
+      "id": "biref",
+      "version": 1,
+      "title": "通用抠图",
+      "author": "handsomer89",
+      "category": "选区与背景",
+      "tags": [
+        "选区与背景",
+        "BiRefNet · FP16"
+      ],
+      "description": "BiRefNet · FP16 · 467.0 MiB。分离完整前景，适合礼服、深色西装和手持花束。可用于换底色、透明 PNG 和 AI 背景。",
+      "modelId": "biref"
+    },
+    {
+      "id": "biref-lite",
+      "version": 1,
+      "title": "轻量抠图",
+      "author": "handsomer89",
+      "category": "选区与背景",
+      "tags": [
+        "选区与背景",
+        "BiRefNet Lite · FP16"
+      ],
+      "description": "BiRefNet Lite · FP16 · 109.2 MiB。用较小的模型分离前景。适合预览和批量换底，可与通用版分别安装。",
+      "modelId": "biref-lite"
+    },
+    {
+      "id": "drunet",
+      "version": 1,
+      "title": "AI 降噪 · DRUNet",
+      "author": "handsomer89",
+      "category": "降噪与超清",
+      "tags": [
+        "降噪与超清",
+        "DRUNet Color"
+      ],
+      "description": "DRUNet Color · 124.5 MiB。按噪声水平去除细密杂色。建议放大检查纹理，使用前请查阅模型来源说明。",
+      "modelId": "drunet"
+    },
+    {
+      "id": "denoise",
+      "version": 1,
+      "title": "AI 降噪",
+      "author": "handsomer89",
+      "category": "降噪与超清",
+      "tags": [
+        "降噪与超清",
+        "NAFNet SIDD · FP16"
+      ],
+      "description": "NAFNet SIDD · FP16 · 56.2 MiB。处理 RAW 解码后的颗粒和彩色噪点，也可用于 JPEG，支持原尺寸局部检查。",
+      "modelId": "denoise"
+    },
+    {
+      "id": "quick",
+      "version": 1,
+      "title": "AI 超清 · 轻量",
+      "author": "handsomer89",
+      "category": "降噪与超清",
+      "tags": [
+        "降噪与超清",
+        "QuickSRNet Large"
+      ],
+      "description": "QuickSRNet Large · 5.0 MiB。快速二倍放大。适合批量交付和较保守的增强，建议从 35 开始。",
+      "modelId": "quick"
+    },
+    {
+      "id": "detail",
+      "version": 1,
+      "title": "AI 超清",
+      "author": "handsomer89",
+      "category": "降噪与超清",
+      "tags": [
+        "降噪与超清",
+        "Real-ESRGAN General"
+      ],
+      "description": "Real-ESRGAN General · 4.6 MiB。分块增强细节，导出二倍尺寸照片。适合裁切后的低分辨率照片。",
+      "modelId": "detail"
+    },
+    {
+      "id": "smooth",
+      "version": 1,
+      "title": "AI 匀肤",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "混合图层 · U-Net"
+      ],
+      "description": "混合图层 · U-Net · 51.2 MiB。预测肤色和明暗修正图层，保留肌理和五官细节。",
+      "modelId": "smooth"
+    },
+    {
+      "id": "abpn",
+      "version": 1,
+      "title": "AI 祛瑕",
+      "author": "handsomer89",
+      "category": "人像精修",
+      "tags": [
+        "人像精修",
+        "双 U-Net · ModelScope"
+      ],
+      "description": "双 U-Net · ModelScope · 217.1 MiB。检测面部瑕疵并在本机分块修补。支持经典、AI、混合三种效果。",
+      "modelId": "abpn"
+    }
+  ]
+}

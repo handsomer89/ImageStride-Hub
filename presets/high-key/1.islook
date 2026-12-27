@@ -1,0 +1,23 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "高调灰阶",
+    "values": {
+      "saturation": -100,
+      "exposure": 0.44,
+      "whites": 17,
+      "highlights": -24,
+      "shadows": 36,
+      "blacks": 6,
+      "contrast": -10
+    },
+    "keywords": [
+      "黑白",
+      "高调",
+      "单色",
+      "灰阶",
+      "调色"
+    ]
+  }
+}

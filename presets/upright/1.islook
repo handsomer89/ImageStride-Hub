@@ -1,0 +1,33 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "半身挺拔",
+    "values": {},
+    "portrait": {
+      "shoulders": 8,
+      "shoulderLift": 13,
+      "neckLength": 8,
+      "upperArm": 11,
+      "shoulderLiftRight": 13,
+      "shouldersRight": 8,
+      "upperArmRight": 11
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "体态",
+      "半身",
+      "姿势",
+      "体型体态",
+      "身形",
+      "液化保护"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "花卉微距",
+    "values": {
+      "exposure": 0.13,
+      "highlights": -23,
+      "shadows": 10,
+      "vibrance": 9,
+      "saturation": -3
+    },
+    "softExposure": true,
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": -8,
+        "lum": 4
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": -12,
+        "lum": -4
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": -6,
+        "lum": 4
+      }
+    ],
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 0,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 0,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 28,
+      "radius": 0.7,
+      "sharpenDetail": 25,
+      "masking": 54,
+      "texture": 14,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "keywords": [
+      "花卉",
+      "鲜花",
+      "微距",
+      "生态",
+      "植物",
+      "自然生态",
+      "HSL",
+      "调色",
+      "混色",
+      "调色细节"
+    ]
+  }
+}

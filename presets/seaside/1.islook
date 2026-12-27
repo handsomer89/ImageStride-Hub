@@ -1,0 +1,67 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "海边礼服",
+    "values": {
+      "temp": 4,
+      "shadows": 19,
+      "highlights": -38,
+      "whites": 9,
+      "vibrance": 15,
+      "contrast": 8
+    },
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 2,
+        "lum": 7
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": -8,
+        "sat": 13,
+        "lum": 8
+      },
+      {
+        "hue": -17,
+        "sat": 6,
+        "lum": -12
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "keywords": [
+      "婚纱",
+      "海边",
+      "礼服",
+      "户外",
+      "暖调",
+      "HSL",
+      "调色",
+      "混色"
+    ]
+  }
+}

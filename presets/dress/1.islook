@@ -1,0 +1,25 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "白纱透亮",
+    "values": {},
+    "garment": {
+      "range": "light",
+      "white": 42,
+      "neutral": 38,
+      "texture": 20,
+      "wrinkles": 20,
+      "dust": 16
+    },
+    "keywords": [
+      "婚礼",
+      "婚纱",
+      "白纱",
+      "礼服",
+      "提亮",
+      "发丝衣物",
+      "衣物"
+    ]
+  }
+}

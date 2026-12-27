@@ -1,0 +1,336 @@
+{
+  "format": "ImageStrideHub",
+  "version": 1,
+  "kind": "workflow",
+  "entries": [
+    {
+      "id": "natural-light",
+      "version": 1,
+      "title": "自然光调整",
+      "author": "handsomer89",
+      "category": "指令修图",
+      "tags": [
+        "光影",
+        "指令修图",
+        "光影重塑",
+        "基础工作流"
+      ],
+      "description": "柔化生硬阴影，调整画面中的窗光与人像光线。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "e9095706dbc37db1db1fbf2545942d9deadc303e44b1f514bef3ad5bc5b5f595",
+      "previewSha256": "8efa285dd07f2e2a9a50e4ffe483e70a3ca03f2a70ae1017c352819e3d50e6c1"
+    },
+    {
+      "id": "clothing",
+      "version": 1,
+      "title": "服装换色",
+      "author": "handsomer89",
+      "category": "指令修图",
+      "tags": [
+        "衣物",
+        "指令修图",
+        "服装换色"
+      ],
+      "description": "用文字指定新的服装颜色，保留衣服版型与衣领。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "ae5c16b37b6d6056c4859434f831cb324b9d9d62c4f133b3280ece2e14426912",
+      "previewSha256": "7b359752dfc758494b8777b306beff6f3796e9018614e277f70a028f5cb0839a"
+    },
+    {
+      "id": "wrinkles",
+      "version": 1,
+      "title": "衣物去褶皱",
+      "author": "handsomer89",
+      "category": "指令修图",
+      "tags": [
+        "衣物",
+        "修复",
+        "指令修图",
+        "AI 衣物去皱"
+      ],
+      "description": "按指令抚平衣物褶皱，保留衣领和布料纹理。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "54fa53b14b094fe627e269a1f68e6c17886da4add4f4ce2d50befe6313334bd8",
+      "previewSha256": "b7d5bdca890cf1be1649665e7587b12131dcd78b0ef53668efd25cb2fed43fa3"
+    },
+    {
+      "id": "sky",
+      "version": 1,
+      "title": "晚霞天空",
+      "author": "handsomer89",
+      "category": "指令修图",
+      "tags": [
+        "场景",
+        "光影",
+        "指令修图",
+        "晚霞天空"
+      ],
+      "description": "将天空换成温暖晚霞，用指令调整云层和天空色彩。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "4339f8c04a5901e554448dbe9db029634353ecb3f8dfa8de74f948f105d538c9",
+      "previewSha256": "3815349d626286dbf65775ba4113714f26cf2400246190111879d9a878433484"
+    },
+    {
+      "id": "flowers",
+      "version": 1,
+      "title": "添加花饰",
+      "author": "handsomer89",
+      "category": "添加物件",
+      "tags": [
+        "场景",
+        "素材",
+        "添加物件",
+        "基础工作流"
+      ],
+      "description": "生成透明物件，直接在照片上调整位置和大小。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "d04eb172025bf99de9547e96a5139f1558257b002b026d68509ac6efd1790b6a",
+      "previewSha256": "1dfcf2868eee8c76c28fbac59c0b9f519fa2e0218737db632a05620ace2f163e"
+    },
+    {
+      "id": "remove",
+      "version": 1,
+      "title": "擦除杂物",
+      "author": "handsomer89",
+      "category": "消除杂物",
+      "tags": [
+        "消除",
+        "消除杂物",
+        "生成式消除"
+      ],
+      "description": "涂选杂物或路人，生成与周围环境相接的背景。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "bf31781102fea2263d9cea2b123c5a420613791cb628686b54345985cf1d86e3",
+      "previewSha256": "0dc2aff2a5bd2d96c88bdc0a11317e6f78d305043dd8f1f6fa4402605a64ebae"
+    },
+    {
+      "id": "replace",
+      "version": 1,
+      "title": "局部替换",
+      "author": "handsomer89",
+      "category": "局部替换",
+      "tags": [
+        "替换",
+        "场景",
+        "局部替换",
+        "仿制图章",
+        "基础工作流"
+      ],
+      "description": "涂出要更改的范围，描述希望出现的物件。默认在草丛中补上小花。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "4604e30d9f6897b719af19556428bf988a0a4a6590fffd99a293c8a999a1ec1b",
+      "previewSha256": "bd2dcf0b0ba0b742d8ce1ddea88f1a52ed48cc444e99988b0b00d3054ac19099"
+    },
+    {
+      "id": "hands",
+      "version": 1,
+      "title": "手持物替换",
+      "author": "handsomer89",
+      "category": "局部替换",
+      "tags": [
+        "替换",
+        "局部替换"
+      ],
+      "description": "选中手里的物件，用文字或参考图指定替换内容。可以先排除皮肤，保留手指。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "98e1c5411ac77cd69f88a360437aae3b1e188c77e7578cf6263e68662a4096ca",
+      "previewSha256": "8694ebd950a4ad3e19fb18367a7f7acbe51746adf3c457a4526b593e7a096a4a"
+    },
+    {
+      "id": "birds",
+      "version": 1,
+      "title": "移除飞鸟",
+      "author": "handsomer89",
+      "category": "消除杂物",
+      "tags": [
+        "消除",
+        "场景",
+        "消除杂物",
+        "移除飞鸟"
+      ],
+      "description": "选中飞鸟，沿周围的云层和天空补齐画面。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "85e1409883366c3e90def060fc395500669fe1d8c3c626eda2b6785c1e659518",
+      "previewSha256": "ba40b069358e735152d26988ba7402492f45c02597bfd9fb8958fa0bd98c86c1"
+    },
+    {
+      "id": "building",
+      "version": 1,
+      "title": "建筑修复",
+      "author": "handsomer89",
+      "category": "修复破损",
+      "tags": [
+        "修复",
+        "修复破损",
+        "建筑修复"
+      ],
+      "description": "涂选墙面裂缝或破损处，参照周围的颜色与纹理修复建筑表面。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "5838c68f89c302bca18fd3da6addc2695475dd1eaf8ba8fbbb08e78a1e798ac0",
+      "previewSha256": "98cb01ae5c59b99e964024f3a53b507a3a8e9ee8a0de5fd71f1f24230d0dae0f"
+    },
+    {
+      "id": "props",
+      "version": 1,
+      "title": "道具修复",
+      "author": "handsomer89",
+      "category": "修复破损",
+      "tags": [
+        "修复",
+        "修复破损",
+        "道具修复"
+      ],
+      "description": "涂抹道具表面的破口和划痕，按原有材质修复。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "a4e7d23cd6be45d83a2c0cb72be922c63d521a77a5935fe54b157de0b01761a8",
+      "previewSha256": "00bcf3eb465c8e9d79ac3c4e1cb3576b8c042288974eafff7bffe1546d925a6a"
+    },
+    {
+      "id": "studio",
+      "version": 1,
+      "title": "影棚布景",
+      "author": "handsomer89",
+      "category": "更换背景",
+      "tags": [
+        "替换",
+        "场景",
+        "更换背景",
+        "基础工作流"
+      ],
+      "description": "让人物保留在原处，将身后的场景换成柔和的影棚背景。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "59c2412792566c92e008abe1f086e3990373797fee063149c75269685bde420e",
+      "previewSha256": "b336c479a91c85708d90644a766274cba7844ce6675756c98ab9f454fcb39d60"
+    },
+    {
+      "id": "outdoor",
+      "version": 1,
+      "title": "户外婚礼",
+      "author": "handsomer89",
+      "category": "更换背景",
+      "tags": [
+        "替换",
+        "场景",
+        "更换背景"
+      ],
+      "description": "将人像背景换成自然光下的婚礼草坪，保留头发轮廓。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "1b8353cf00681e5aed05a208b087266f5acc32cb7415718735a4f4780897c702",
+      "previewSha256": "603840a1128139adf344aff02761eed3cccbc76db56b4a0c87bb1931546bd66a"
+    },
+    {
+      "id": "extend",
+      "version": 1,
+      "title": "延展画面",
+      "author": "handsomer89",
+      "category": "创意扩图",
+      "tags": [
+        "场景",
+        "创意扩图",
+        "基础工作流"
+      ],
+      "description": "向画面外扩展背景，给主体和构图留出更多空间。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "66198710367da65b004e5c3dba2c2f78e81a521ec8e64b72233bf00a2917128e",
+      "previewSha256": "19c157a51bdc7468168474b2db14b9cdc031168571bcf0dd50ca307fe6a05614"
+    },
+    {
+      "id": "background",
+      "version": 1,
+      "title": "生成背景素材",
+      "author": "handsomer89",
+      "category": "文字生图",
+      "tags": [
+        "场景",
+        "素材",
+        "文字生图",
+        "基础工作流"
+      ],
+      "description": "描述场景与光线，指定画幅，独立生成一张新图。无需导入照片。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "bc5e2bdfe13a8d101d39b5d49ca42a205cb85e8cb4542fc1d2f2f32a71a2cf2f",
+      "previewSha256": "526f5ab28ae4ffa10c72f7b093d876694de66f3da8a061c3912bba9fe8644797"
+    },
+    {
+      "id": "shoes",
+      "version": 1,
+      "title": "鞋面去污",
+      "author": "handsomer89",
+      "category": "修复破损",
+      "tags": [
+        "衣物",
+        "修复",
+        "修复破损",
+        "鞋面去污"
+      ],
+      "description": "涂选鞋面的污渍，清理污点并保留鞋面光泽。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "87d7d83533641ab3b0324d0fa8f4fdf143ec18020f3d249f42970259c9124142",
+      "previewSha256": "759be2985d3e818414ef751b0afc4d1624692c4f05aa2479b461357e70619fc3"
+    },
+    {
+      "id": "skirt",
+      "version": 1,
+      "title": "裙摆平整",
+      "author": "handsomer89",
+      "category": "修复破损",
+      "tags": [
+        "衣物",
+        "修复",
+        "修复破损",
+        "裙摆平整"
+      ],
+      "description": "选中裙摆，整理裙边与不自然的褶皱。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "05d80f42bcb11b7fd525d85f3539665c8848d64f77766be2fd24fd199f37abfa",
+      "previewSha256": "81e007c85d1f9628c4677d58906abfd2f0b7ef61493a76478b05968eb5af45ef"
+    },
+    {
+      "id": "moire",
+      "version": 1,
+      "title": "去摩尔纹",
+      "author": "handsomer89",
+      "category": "修复破损",
+      "tags": [
+        "修复",
+        "衣物",
+        "修复破损",
+        "去摩尔纹"
+      ],
+      "description": "涂选出现干涉条纹的布料，减弱摩尔纹。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "326c5a8d390b1052ce8b74560f98f5be913ed930d34b8a7877f54efe8103e80e",
+      "previewSha256": "f8325de58c0522956bff387718e94869eed43317297247913e6520a9752fa8e3"
+    },
+    {
+      "id": "grass",
+      "version": 1,
+      "title": "补草地",
+      "author": "handsomer89",
+      "category": "修复破损",
+      "tags": [
+        "修复",
+        "场景",
+        "修复破损",
+        "补草地"
+      ],
+      "description": "涂选裸土或枯草，参照相邻草坪的色泽和疏密补齐草地。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "23a6c1b86605886c33ca892aef07124b112126b42f1753a2ec4291f3dc14f219",
+      "previewSha256": "d93f97012858d983e7f708d856679eb9b8ae95131ead8fd336e8da0df19bfdb4"
+    },
+    {
+      "id": "beach",
+      "version": 1,
+      "title": "沙滩清理",
+      "author": "handsomer89",
+      "category": "消除杂物",
+      "tags": [
+        "修复",
+        "场景",
+        "消除",
+        "消除杂物",
+        "沙滩清理"
+      ],
+      "description": "涂选脚印或杂物，补齐周围的细沙纹理。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "c397073ae7c47678ac36eacc97a85290192eafbdca1ac4e763f5aa209715f371",
+      "previewSha256": "04f61a8fd9b596f3d016581b01b9500c2ebc5fc3da0cf89a50f2151cc415026b"
+    },
+    {
+      "id": "restore",
+      "version": 1,
+      "title": "老照片修复",
+      "author": "handsomer89",
+      "category": "指令修图",
+      "tags": [
+        "修复",
+        "指令修图",
+        "老照片修复"
+      ],
+      "description": "改善老照片褪色、折痕和划痕，修复前可先调整指令。 图示仅供参考，生成效果随照片和指令变化。",
+      "sha256": "863a5d7e230cd5d0b837751ed9a630edc4a879aa74e3651d12f0a33c6350a32a",
+      "previewSha256": "bf1f64ac2256b83bc23f02395a0e716a9a15e6afc53cc91b70de9c9c27db5b3f"
+    }
+  ]
+}

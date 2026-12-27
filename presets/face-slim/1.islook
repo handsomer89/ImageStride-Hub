@@ -1,0 +1,31 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "小脸留神韵",
+    "values": {},
+    "portrait": {
+      "smallFace": 14,
+      "slimFace": 8,
+      "eyeSize": 4,
+      "noseWidth": 5,
+      "slimFaceRight": 8,
+      "eyeSizeRight": 4
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "五官",
+      "小脸",
+      "瘦脸",
+      "脸型五官",
+      "液化保护"
+    ]
+  }
+}

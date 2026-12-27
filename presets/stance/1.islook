@@ -1,0 +1,31 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "站姿修长",
+    "values": {},
+    "portrait": {
+      "shoulderLift": 10,
+      "waist": 8,
+      "torsoLength": -4,
+      "legLength": 14,
+      "shoulderLiftRight": 10
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "体态",
+      "全身",
+      "站姿",
+      "体型体态",
+      "身形",
+      "液化保护"
+    ]
+  }
+}

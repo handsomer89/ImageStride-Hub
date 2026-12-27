@@ -1,0 +1,24 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "轻修留纹",
+    "values": {
+      "even": 16,
+      "brighten": 7
+    },
+    "portrait": {
+      "frequency": 26,
+      "lowFrequency": 11,
+      "highFrequency": 14,
+      "neutralGray": 13
+    },
+    "keywords": [
+      "人像",
+      "肤色",
+      "自然",
+      "磨皮",
+      "皮肤纹理"
+    ]
+  }
+}

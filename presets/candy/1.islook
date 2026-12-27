@@ -1,0 +1,45 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "糖果日记",
+    "values": {
+      "exposure": 0.18,
+      "tint": 6,
+      "temp": -4,
+      "vibrance": 26,
+      "contrast": -5,
+      "shadows": 23
+    },
+    "curves": {
+      "rgb": [
+        [
+          0,
+          8
+        ],
+        [
+          92,
+          91
+        ],
+        [
+          182,
+          192
+        ],
+        [
+          255,
+          250
+        ]
+      ]
+    },
+    "keywords": [
+      "儿童",
+      "亲子",
+      "明快",
+      "色彩",
+      "儿童与新生儿",
+      "冷调",
+      "调色",
+      "曲线"
+    ]
+  }
+}

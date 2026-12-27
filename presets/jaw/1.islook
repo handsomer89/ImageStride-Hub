@@ -1,0 +1,36 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "柔和下颌",
+    "values": {},
+    "portrait": {
+      "jaw": 16,
+      "chinPoint": 7,
+      "chin": 5,
+      "temple": 4,
+      "doubleChin": 52,
+      "jawContour": 27,
+      "templeRight": 4,
+      "jawRight": 16,
+      "chinPointRight": 7
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "keywords": [
+      "人像",
+      "五官",
+      "下颌",
+      "下巴",
+      "轮廓",
+      "脸型五官",
+      "肤色",
+      "液化保护"
+    ]
+  }
+}

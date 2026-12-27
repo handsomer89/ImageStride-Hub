@@ -1,0 +1,25 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "初秋胶片",
+    "values": {
+      "contrast": 18,
+      "temp": 24,
+      "tint": -13,
+      "blacks": 24,
+      "saturation": -13,
+      "grain": 28,
+      "vignette": 18
+    },
+    "keywords": [
+      "胶片",
+      "秋天",
+      "外景",
+      "怀旧",
+      "暖调",
+      "颗粒",
+      "调色"
+    ]
+  }
+}

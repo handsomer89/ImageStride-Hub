@@ -1,0 +1,49 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "窗边午后",
+    "values": {
+      "temp": 4,
+      "shadows": 13,
+      "highlights": -16,
+      "whites": 6,
+      "blacks": -6,
+      "saturation": -8
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 38,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "window",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -20,
+          "elevation": 36,
+          "intensity": 88,
+          "radius": 56,
+          "softness": 37,
+          "shadows": 42,
+          "temperature": 32,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "人像",
+      "室内",
+      "窗光",
+      "自然光",
+      "写真",
+      "暖调",
+      "调色",
+      "光影"
+    ]
+  }
+}

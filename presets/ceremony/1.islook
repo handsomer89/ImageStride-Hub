@@ -1,0 +1,144 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "仪式白纱精修",
+    "values": {
+      "exposure": 0.12,
+      "highlights": -40,
+      "whites": -11,
+      "shadows": 17,
+      "tint": 2,
+      "blacks": 2,
+      "saturation": -3,
+      "brighten": 6
+    },
+    "softExposure": true,
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 12,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 20,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 23,
+      "radius": 0.8,
+      "sharpenDetail": 25,
+      "masking": 63,
+      "texture": 0,
+      "clarity": 0,
+      "dehaze": 0,
+      "recover": true,
+      "brightDetail": 54
+    },
+    "portrait": {
+      "skinBalance": 29,
+      "skinRedness": 21,
+      "skinYellow": 17,
+      "skinLift": 16,
+      "acne": 35,
+      "spots": 20,
+      "textureKeep": 63,
+      "frequency": 22,
+      "highFrequency": 12,
+      "oilControl": 23,
+      "darkCircles": 14,
+      "irisLight": 9,
+      "lipGloss": 10,
+      "toothTone": 12,
+      "slimFace": 8,
+      "jaw": 7,
+      "temple": 4,
+      "eyeSize": 5,
+      "noseWidth": 4,
+      "shoulderLift": 9,
+      "neckLength": 8,
+      "upperArm": 9,
+      "waist": 7,
+      "slimFaceRight": 8,
+      "templeRight": 4,
+      "jawRight": 7,
+      "eyeSizeRight": 5,
+      "shoulderLiftRight": 9,
+      "upperArmRight": 9
+    },
+    "repair": {
+      "mode": "hybrid",
+      "protect": true
+    },
+    "complexion": {
+      "strength": 20,
+      "texture": 68
+    },
+    "semantic": [
+      {
+        "exposure": 0.04,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 5,
+        "saturation": -2,
+        "opacity": 66,
+        "feather": 12,
+        "bits": 2,
+        "invert": false,
+        "enabled": true,
+        "hairTexture": 28,
+        "hairGloss": 22
+      }
+    ],
+    "garment": {
+      "range": "light",
+      "neutral": 23,
+      "white": 13,
+      "texture": 24,
+      "wrinkles": 19
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "matte",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 14,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "soften",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -142,
+          "elevation": 38,
+          "intensity": 90,
+          "radius": 95,
+          "softness": 82,
+          "shadows": 0,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "婚纱",
+      "婚礼",
+      "白纱",
+      "仪式",
+      "高光",
+      "人像",
+      "磨皮",
+      "匀肤",
+      "祛瑕",
+      "RAW",
+      "降噪",
+      "调色"
+    ]
+  }
+}

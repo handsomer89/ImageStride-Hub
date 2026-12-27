@@ -1,0 +1,28 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "眉眼有神",
+    "values": {},
+    "portrait": {
+      "browArch": 8,
+      "browThickness": 6,
+      "eyeSize": 7,
+      "eyeTilt": 5,
+      "irisLight": 13,
+      "eyesLight": 10,
+      "browThicknessRight": 6,
+      "browArchRight": 8,
+      "eyeSizeRight": 7,
+      "eyeTiltRight": 5
+    },
+    "keywords": [
+      "人像",
+      "五官",
+      "眉眼",
+      "眼睛",
+      "脸型五官",
+      "肤色"
+    ]
+  }
+}

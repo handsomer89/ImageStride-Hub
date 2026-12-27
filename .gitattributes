@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.islook text eol=lf
+*.isflow text eol=lf
+*.json text eol=lf
+*.webp binary
+*.isidx binary

@@ -1,0 +1,22 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "经典黑白",
+    "values": {
+      "saturation": -100,
+      "contrast": 22,
+      "exposure": 0.12,
+      "highlights": -12,
+      "grain": 15,
+      "sharpness": 22
+    },
+    "keywords": [
+      "黑白",
+      "单色",
+      "纪实",
+      "街拍",
+      "对比度"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "舞台剪影",
+    "values": {
+      "saturation": -100,
+      "exposure": -0.23,
+      "whites": 19,
+      "highlights": -13,
+      "shadows": -31,
+      "blacks": -22,
+      "contrast": 29,
+      "vignette": 27
+    },
+    "keywords": [
+      "黑白",
+      "舞台",
+      "剪影",
+      "逆光",
+      "调色"
+    ]
+  }
+}

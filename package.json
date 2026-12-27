@@ -1,0 +1,10 @@
+{
+  "name": "imagestride-hub",
+  "private": true,
+  "scripts": {
+    "previews": "node scripts/compact-previews.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  }
+}

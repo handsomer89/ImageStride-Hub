@@ -1,0 +1,51 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "暮色头纱",
+    "values": {
+      "temp": -6,
+      "contrast": 19,
+      "highlights": -26,
+      "shadows": -6,
+      "whites": 11,
+      "blacks": -12,
+      "vignette": 19,
+      "saturation": -8
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 31,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "rim",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -43,
+          "elevation": 14,
+          "intensity": 90,
+          "radius": 90,
+          "softness": 62,
+          "shadows": 0,
+          "temperature": 35,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "婚礼",
+      "头纱",
+      "黄昏",
+      "逆光",
+      "婚纱",
+      "冷调",
+      "调色",
+      "光影"
+    ]
+  }
+}

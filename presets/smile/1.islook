@@ -1,0 +1,23 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "自然微笑",
+    "values": {},
+    "portrait": {
+      "smile": 13,
+      "upperLip": 4,
+      "lipGloss": 7,
+      "toothTone": 10,
+      "teeth": 6
+    },
+    "keywords": [
+      "人像",
+      "五官",
+      "微笑",
+      "嘴角",
+      "脸型五官",
+      "肤色"
+    ]
+  }
+}

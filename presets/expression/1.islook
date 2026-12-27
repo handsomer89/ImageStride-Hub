@@ -1,0 +1,31 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "眼神与微笑",
+    "values": {
+      "brighten": 8
+    },
+    "portrait": {
+      "eyeLines": 20,
+      "sclera": 15,
+      "irisLight": 20,
+      "catchlight": 29,
+      "smileLines": 24,
+      "smileLinesRight": 24,
+      "teeth": 14,
+      "toothTone": 17,
+      "toothDetail": 11,
+      "lipLines": 18,
+      "lipGloss": 16
+    },
+    "keywords": [
+      "人像",
+      "眼神",
+      "眼睛",
+      "微笑",
+      "肤质肤色",
+      "肤色"
+    ]
+  }
+}

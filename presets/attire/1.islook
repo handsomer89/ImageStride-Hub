@@ -1,0 +1,24 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "衣物去皱",
+    "values": {},
+    "garment": {
+      "wrinkles": 63,
+      "upperCoarse": 54,
+      "lowerFine": 45,
+      "lowerCoarse": 34,
+      "texture": 17,
+      "sweat": 16
+    },
+    "keywords": [
+      "人像",
+      "衣物",
+      "去皱",
+      "褶皱",
+      "面料",
+      "发丝衣物"
+    ]
+  }
+}

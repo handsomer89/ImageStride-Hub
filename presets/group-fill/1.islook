@@ -1,0 +1,47 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "合影补光",
+    "values": {
+      "shadows": 24,
+      "highlights": -19,
+      "whites": 3,
+      "contrast": 4,
+      "vibrance": 9
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 30,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "fill",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -112,
+          "elevation": 76,
+          "intensity": 75,
+          "radius": 81,
+          "softness": 90,
+          "shadows": 14,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "婚礼",
+      "合照",
+      "合影",
+      "补光",
+      "婚礼跟拍",
+      "调色",
+      "光影"
+    ]
+  }
+}

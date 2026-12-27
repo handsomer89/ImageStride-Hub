@@ -1,0 +1,23 @@
+{
+  "format": "ImageStride Workflow",
+  "version": 1,
+  "workflow": {
+    "name": "手持物替换",
+    "mode": "fill",
+    "variant": "turbo",
+    "region": "brush",
+    "prompt": "将手里的物件换成一小束奶白色郁金香，花茎自然握在原来的手中，保留手指的遮挡、握姿与原始光线。",
+    "negative": "",
+    "resolution": 1024,
+    "aspect": "3:2",
+    "steps": 25,
+    "cfg": 1,
+    "seed": 42,
+    "random": true,
+    "side": "all",
+    "extend": 25,
+    "feather": 2,
+    "blend": 100,
+    "regionTask": "replace"
+  }
+}

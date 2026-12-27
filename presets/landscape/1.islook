@@ -1,0 +1,89 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "山湖通透",
+    "values": {
+      "exposure": 0.08,
+      "temp": -3,
+      "highlights": -28,
+      "shadows": 22,
+      "whites": 6,
+      "blacks": -5,
+      "vibrance": 11
+    },
+    "softExposure": true,
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": -6,
+        "sat": 7,
+        "lum": 3
+      },
+      {
+        "hue": -5,
+        "sat": 4,
+        "lum": -6
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 0,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 0,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 16,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 62,
+      "texture": 7,
+      "clarity": 9,
+      "dehaze": 13
+    },
+    "keywords": [
+      "风景",
+      "山水",
+      "湖泊",
+      "生态",
+      "通透",
+      "自然生态",
+      "冷调",
+      "HSL",
+      "调色",
+      "混色",
+      "调色细节"
+    ]
+  }
+}

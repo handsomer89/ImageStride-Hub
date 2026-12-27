@@ -1,0 +1,24 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "落日余温",
+    "values": {
+      "temp": 36,
+      "tint": 7,
+      "contrast": 12,
+      "exposure": 0.1,
+      "shadows": 14,
+      "highlights": -16,
+      "grain": 14
+    },
+    "keywords": [
+      "日落",
+      "夕阳",
+      "暖调",
+      "逆光",
+      "户外",
+      "旅拍"
+    ]
+  }
+}

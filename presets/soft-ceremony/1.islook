@@ -1,0 +1,63 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "仪式柔光",
+    "values": {
+      "exposure": 0.22,
+      "shadows": 15,
+      "highlights": -22,
+      "blacks": 5,
+      "tint": 3,
+      "temp": 7,
+      "contrast": -6,
+      "smooth": 13,
+      "even": 18,
+      "brighten": 11
+    },
+    "portrait": {
+      "oilControl": 27,
+      "lipColor": 13,
+      "eyeBags": 19,
+      "toothTone": 14
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 24,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "soften",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -142,
+          "elevation": 38,
+          "intensity": 90,
+          "radius": 95,
+          "softness": 82,
+          "shadows": 0,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "婚礼",
+      "仪式",
+      "柔光",
+      "白纱",
+      "婚礼跟拍",
+      "人像",
+      "暖调",
+      "磨皮",
+      "匀肤",
+      "调色",
+      "肤色",
+      "光影"
+    ]
+  }
+}

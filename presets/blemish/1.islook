@@ -1,0 +1,29 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "自然祛瑕",
+    "values": {
+      "even": 12
+    },
+    "portrait": {
+      "acne": 46,
+      "spots": 27,
+      "textureKeep": 58,
+      "darkCircles": 17
+    },
+    "repair": {
+      "mode": "classic",
+      "protect": true
+    },
+    "keywords": [
+      "人像",
+      "皮肤",
+      "祛痘",
+      "祛瑕",
+      "肤质肤色",
+      "匀肤",
+      "肤色"
+    ]
+  }
+}

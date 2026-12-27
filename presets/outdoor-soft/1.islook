@@ -1,0 +1,173 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "户外人像柔光",
+    "values": {
+      "exposure": 0.14,
+      "highlights": -34,
+      "shadows": 21,
+      "whites": -6,
+      "vibrance": 9,
+      "temp": 2,
+      "brighten": 4
+    },
+    "softExposure": true,
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": -1,
+        "sat": -3,
+        "lum": 4
+      },
+      {
+        "hue": 6,
+        "sat": -6,
+        "lum": 3
+      },
+      {
+        "hue": -4,
+        "sat": -12,
+        "lum": 5
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": -5,
+        "sat": 2,
+        "lum": -4
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 9,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 18,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 20,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 63,
+      "texture": 0,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "portrait": {
+      "skinBalance": 25,
+      "skinRedness": 23,
+      "skinYellow": 12,
+      "skinLift": 24,
+      "acne": 28,
+      "spots": 14,
+      "textureKeep": 68,
+      "frequency": 17,
+      "highFrequency": 8,
+      "oilControl": 15,
+      "darkCircles": 14,
+      "eyesLight": 12,
+      "irisLight": 8,
+      "lipColor": 7,
+      "slimFace": 6,
+      "eyeSize": 4,
+      "cheekbone": 3,
+      "neckLength": 7,
+      "arms": 8,
+      "waist": 7,
+      "legLength": 7,
+      "slimFaceRight": 6,
+      "cheekboneRight": 3,
+      "eyeSizeRight": 4,
+      "armsRight": 8
+    },
+    "repair": {
+      "mode": "classic",
+      "protect": true
+    },
+    "semantic": [
+      {
+        "exposure": 0.05,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 8,
+        "saturation": -1,
+        "opacity": 66,
+        "feather": 12,
+        "bits": 2,
+        "invert": false,
+        "enabled": true,
+        "hairTexture": 28,
+        "hairGloss": 22
+      }
+    ],
+    "garment": {
+      "wrinkles": 23,
+      "texture": 16,
+      "neutral": 12
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "semantic",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 16,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "fill",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -112,
+          "elevation": 76,
+          "intensity": 75,
+          "radius": 81,
+          "softness": 90,
+          "shadows": 14,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "人像",
+      "外景",
+      "逆光",
+      "柔光",
+      "旅拍",
+      "户外",
+      "暖调",
+      "磨皮",
+      "祛瑕",
+      "降噪",
+      "HSL",
+      "调色"
+    ]
+  }
+}

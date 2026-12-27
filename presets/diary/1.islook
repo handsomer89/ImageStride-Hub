@@ -1,0 +1,21 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "冷调日记",
+    "values": {
+      "temp": -35,
+      "tint": 5,
+      "exposure": 0.16,
+      "saturation": -25,
+      "contrast": -10
+    },
+    "keywords": [
+      "胶片",
+      "日系",
+      "冷调",
+      "纪实",
+      "调色"
+    ]
+  }
+}

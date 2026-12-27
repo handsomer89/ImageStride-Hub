@@ -1,0 +1,86 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "林间绿意",
+    "values": {
+      "exposure": 0.1,
+      "highlights": -28,
+      "shadows": 19,
+      "blacks": -5,
+      "vibrance": 10,
+      "tint": 3
+    },
+    "softExposure": true,
+    "mixer": [
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 6,
+        "sat": -8,
+        "lum": 4
+      },
+      {
+        "hue": -4,
+        "sat": 8,
+        "lum": 6
+      },
+      {
+        "hue": -7,
+        "sat": -5,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 0,
+      "luminanceDetail": 50,
+      "luminanceContrast": 0,
+      "colorNoise": 0,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 0,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 0,
+      "texture": 12,
+      "clarity": 6,
+      "dehaze": 5
+    },
+    "keywords": [
+      "风景",
+      "植物",
+      "绿色",
+      "树林",
+      "自然生态",
+      "HSL",
+      "调色",
+      "混色",
+      "调色细节"
+    ]
+  }
+}

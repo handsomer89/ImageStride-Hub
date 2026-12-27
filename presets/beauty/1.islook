@@ -1,0 +1,20 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "人像精修",
+    "values": {
+      "smooth": 65,
+      "even": 50,
+      "brighten": 32,
+      "sharpness": 15
+    },
+    "keywords": [
+      "人像",
+      "写真",
+      "肤色",
+      "磨皮",
+      "提亮"
+    ]
+  }
+}

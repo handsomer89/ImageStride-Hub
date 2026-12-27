@@ -1,0 +1,29 @@
+name = "imagestride-hub"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+[assets]
+directory = ".public"
+html_handling = "none"
+run_worker_first = ["/v1/*", "/v2/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "imagestride-community"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Use namespace IDs not already assigned to other limiters in your account.
+[[ratelimits]]
+name = "INSTALL"
+namespace_id = "9641"
+simple = { limit = 60, period = 60 }
+
+[[ratelimits]]
+name = "BURST"
+namespace_id = "9642"
+simple = { limit = 100, period = 10 }

@@ -1,0 +1,25 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "控油留亮",
+    "values": {
+      "even": 8
+    },
+    "portrait": {
+      "oilControl": 57,
+      "foreheadLines": 23,
+      "browLines": 20,
+      "neutralGray": 17
+    },
+    "keywords": [
+      "人像",
+      "肤色",
+      "控油",
+      "反光",
+      "肤质肤色",
+      "磨皮",
+      "匀肤"
+    ]
+  }
+}

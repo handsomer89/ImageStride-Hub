@@ -1,0 +1,179 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "暖灯婚宴精修",
+    "values": {
+      "exposure": 0.17,
+      "temp": -14,
+      "tint": 3,
+      "highlights": -26,
+      "shadows": 18,
+      "contrast": 3,
+      "blacks": -2,
+      "even": 4,
+      "brighten": 4
+    },
+    "softExposure": true,
+    "mixer": [
+      {
+        "hue": 1,
+        "sat": -4,
+        "lum": 2
+      },
+      {
+        "hue": -2,
+        "sat": -6,
+        "lum": 6
+      },
+      {
+        "hue": -5,
+        "sat": -14,
+        "lum": 4
+      },
+      {
+        "hue": 0,
+        "sat": -8,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 23,
+      "luminanceDetail": 63,
+      "luminanceContrast": 0,
+      "colorNoise": 32,
+      "colorDetail": 50,
+      "colorSmoothness": 50,
+      "amount": 15,
+      "radius": 1,
+      "sharpenDetail": 25,
+      "masking": 68,
+      "texture": 0,
+      "clarity": 0,
+      "dehaze": 0
+    },
+    "portrait": {
+      "skinBalance": 30,
+      "skinYellow": 40,
+      "skinRedness": 15,
+      "skinLift": 20,
+      "acne": 32,
+      "spots": 16,
+      "textureKeep": 65,
+      "frequency": 22,
+      "highFrequency": 8,
+      "darkCircles": 12,
+      "oilControl": 22,
+      "eyesLight": 9,
+      "toothTone": 16,
+      "lipColor": 5,
+      "slimFace": 6,
+      "eyeSize": 4,
+      "shoulderLift": 6,
+      "neckLength": 4,
+      "upperArm": 6,
+      "slimFaceRight": 6,
+      "eyeSizeRight": 4,
+      "shoulderLiftRight": 6,
+      "upperArmRight": 6
+    },
+    "repair": {
+      "mode": "hybrid",
+      "protect": true
+    },
+    "complexion": {
+      "strength": 18,
+      "texture": 78
+    },
+    "semantic": [
+      {
+        "exposure": 0.05,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 7,
+        "saturation": -6,
+        "opacity": 66,
+        "feather": 12,
+        "bits": 2,
+        "invert": false,
+        "enabled": true,
+        "hairTexture": 28,
+        "hairGloss": 22
+      }
+    ],
+    "garment": {
+      "neutral": 38,
+      "white": 15,
+      "dark": 18,
+      "wrinkles": 32,
+      "texture": 13
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "semantic",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 11,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "fill",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -112,
+          "elevation": 76,
+          "intensity": 75,
+          "radius": 81,
+          "softness": 90,
+          "shadows": 14,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "婚礼",
+      "婚宴",
+      "暖光",
+      "室内",
+      "肤色",
+      "人像",
+      "冷调",
+      "磨皮",
+      "匀肤",
+      "祛瑕",
+      "降噪",
+      "HSL"
+    ]
+  }
+}

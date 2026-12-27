@@ -1,0 +1,8 @@
+/.wrangler/
+/.public/
+/node_modules/
+/wrangler.toml
+/.dev.vars*
+/.env*
+*.sqlite*
+*.db*

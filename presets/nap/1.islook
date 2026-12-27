@@ -1,0 +1,68 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "暖阳午睡",
+    "values": {
+      "exposure": 0.14,
+      "temp": 10,
+      "highlights": -22,
+      "shadows": 14,
+      "blacks": 5,
+      "contrast": -8
+    },
+    "mixer": [
+      {
+        "hue": 3,
+        "sat": -14,
+        "lum": 5
+      },
+      {
+        "hue": 2,
+        "sat": -11,
+        "lum": 8
+      },
+      {
+        "hue": -3,
+        "sat": -13,
+        "lum": 3
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      }
+    ],
+    "keywords": [
+      "儿童",
+      "新生儿",
+      "暖光",
+      "室内",
+      "儿童与新生儿",
+      "暖调",
+      "HSL",
+      "调色",
+      "混色"
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "format": "ImageStride",
+  "version": 2,
+  "preset": {
+    "name": "红幕双人精修",
+    "values": {
+      "exposure": 0.18,
+      "temp": 10,
+      "tint": 4,
+      "contrast": 7,
+      "highlights": -16,
+      "shadows": 1,
+      "whites": -12,
+      "blacks": -1,
+      "vibrance": 5,
+      "even": 3,
+      "brighten": 3
+    },
+    "softExposure": true,
+    "mixer": [
+      {
+        "hue": 3,
+        "sat": -3,
+        "lum": 0
+      },
+      {
+        "hue": -1,
+        "sat": 3,
+        "lum": 5
+      },
+      {
+        "hue": -3,
+        "sat": 2,
+        "lum": 3
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 0,
+        "sat": 0,
+        "lum": 0
+      },
+      {
+        "hue": 5,
+        "sat": -6,
+        "lum": 1
+      }
+    ],
+    "curves": {
+      "rgb": [
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          54
+        ],
+        [
+          138,
+          140
+        ],
+        [
+          224,
+          223
+        ],
+        [
+          255,
+          253
+        ]
+      ]
+    },
+    "develop": {
+      "fbdd": 0,
+      "neural": 0,
+      "luminance": 46,
+      "luminanceDetail": 54,
+      "luminanceContrast": 0,
+      "colorNoise": 72,
+      "colorDetail": 50,
+      "colorSmoothness": 77,
+      "amount": 62,
+      "radius": 1.5,
+      "sharpenDetail": 25,
+      "masking": 47,
+      "texture": 20,
+      "clarity": 23,
+      "dehaze": 0,
+      "profile": {
+        "kind": "portrait",
+        "amount": 100
+      },
+      "recover": true,
+      "blotches": 65,
+      "brightDetail": 68
+    },
+    "portrait": {
+      "skinBalance": 34,
+      "skinRedness": 21,
+      "skinYellow": 10,
+      "neckLines": 37,
+      "jawContour": 36,
+      "doubleChin": 58,
+      "skinLift": 23,
+      "acne": 37,
+      "spots": 19,
+      "textureKeep": 58,
+      "frequency": 24,
+      "highFrequency": 10,
+      "neutralGray": 18,
+      "darkCircles": 16,
+      "oilControl": 20,
+      "eyesLight": 10,
+      "flashReflection": 65,
+      "browEyeDetail": 46,
+      "toothTone": 9,
+      "slimFace": 7,
+      "jaw": 5,
+      "eyeSize": 4,
+      "noseWidth": 3,
+      "shoulderLift": 7,
+      "neckWidth": 4,
+      "arms": 6,
+      "slimBody": 4,
+      "waist": 4,
+      "slimFaceRight": 7,
+      "jawRight": 5,
+      "eyeSizeRight": 4,
+      "neckWidthRight": 4,
+      "shoulderLiftRight": 7,
+      "armsRight": 6
+    },
+    "repair": {
+      "mode": "hybrid",
+      "protect": true
+    },
+    "complexion": {
+      "strength": 19,
+      "texture": 74
+    },
+    "semantic": [
+      {
+        "exposure": 0.03,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 5,
+        "saturation": -3,
+        "opacity": 66,
+        "feather": 12,
+        "bits": 2,
+        "invert": false,
+        "enabled": true,
+        "hairTexture": 28,
+        "hairGloss": 22
+      },
+      {
+        "exposure": 0,
+        "temp": 0,
+        "tint": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "opacity": 100,
+        "feather": 10,
+        "bits": 4,
+        "invert": false,
+        "enabled": true,
+        "bodySmooth": 24,
+        "bodyEven": 28,
+        "bodyBright": 9
+      }
+    ],
+    "garment": {
+      "wrinkles": 28,
+      "texture": 14,
+      "neutral": 22,
+      "white": 9,
+      "dark": 10
+    },
+    "guard": {
+      "enabled": true,
+      "quality": "semantic",
+      "strength": 100,
+      "range": 0,
+      "manual": true
+    },
+    "lighting": {
+      "enabled": true,
+      "strength": 7,
+      "relief": 62,
+      "highlights": 100,
+      "useDepth": false,
+      "lights": [
+        {
+          "kind": "soften",
+          "enabled": true,
+          "target": "full",
+          "x": 0.5,
+          "y": 0.42,
+          "angle": -142,
+          "elevation": 38,
+          "intensity": 90,
+          "radius": 95,
+          "softness": 82,
+          "shadows": 0,
+          "temperature": 0,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "keywords": [
+      "婚礼",
+      "婚宴",
+      "双人",
+      "合照",
+      "红幕",
+      "肤色",
+      "人像",
+      "暖调",
+      "磨皮",
+      "匀肤",
+      "祛瑕",
+      "RAW"
+    ]
+  }
+}
