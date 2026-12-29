@@ -16,7 +16,7 @@ const row = (id, version = 1, category = '人像') => ({
 const index = (kind, entries) => JSON.stringify({ format: 'ImageStrideHub', version: 1, kind, entries })
 const decode = (file) => JSON.parse(brotliDecompressSync(readFileSync(file)))
 
-function fixture(t, presets = [], workflows = []) {
+function fixture(t, presets) {
   const root = mkdtempSync(join(tmpdir(), 'imagestride-pages-'))
   t.after(() => rmSync(root, { recursive: true, force: true }))
   const put = (name, bytes) => {
@@ -25,17 +25,14 @@ function fixture(t, presets = [], workflows = []) {
     writeFileSync(file, bytes)
   }
   put('presets/index.json', index('preset', presets))
-  put('workflows/index.json', index('workflow', workflows))
   put('models/index.json', index('model', []))
-  return { root, put, page: (id, kind = 'preset') => join(root, 'pages', kind + 's', id + '.isidx') }
+  return { root, put, page: (id) => join(root, 'pages', 'presets', id + '.isidx') }
 }
 
 test('latest versions retain first-seen id order, then all history in source order', (t) => {
   const current = Array.from({ length: 24 }, (_, i) => row('p' + i))
   const first = { ...row('lead', 9, '风景'), source: 'private', url: 'local' }
-  const { root, page } = fixture(t,
-    [row('lead', 1, '旧分类'), ...current, first, row('lead', 3)],
-    [row('single', 1, '历史'), row('single', 2)])
+  const { root, page } = fixture(t, [row('lead', 1, '旧分类'), ...current, first, row('lead', 3)])
   buildPages(root)
   const dir = decode(page('index'))
   parseHubPart(dir, 'preset', 'start')
@@ -51,12 +48,6 @@ test('latest versions retain first-seen id order, then all history in source ord
   parseHubPart(table, 'preset', 'search')
   assert.deepEqual(table.entries, [...dir.first, ...second.entries].map((r) =>
     [r.id, r.version, r.title, r.category, r.author, r.tags, r.description]))
-  const single = decode(page('index', 'workflow'))
-  assert.equal(single.total, 1)
-  assert.equal(single.count, 2)
-  assert.deepEqual(single.first, [row('single', 2), row('single', 1, '历史')])
-  assert.deepEqual(single.categories, ['人像'])
-  assert.deepEqual(single.more, [])
 })
 
 test('check accepts a different Brotli encoder and rejects wrong hashes, content, and references', (t) => {
@@ -89,7 +80,7 @@ test('check accepts a different Brotli encoder and rejects wrong hashes, content
   assert.throws(check, /摘要/)
 })
 
-test('up to 10,000 versions, including final partial page, and empty workflow catalog', (t) => {
+test('up to 10,000 versions, including final partial page', (t) => {
   const rows = Array.from({ length: 10000 }, (_, i) => row('item-' + i))
   const { root, page, put } = fixture(t, rows)
   buildPages(root)
@@ -97,9 +88,6 @@ test('up to 10,000 versions, including final partial page, and empty workflow ca
   assert.equal(dir.more.length, 416)
   assert.deepEqual(decode(page(dir.more.at(-1))).entries, rows.slice(-16))
   assert.equal(decode(page(dir.search)).entries.length, 10000)
-  const empty = decode(page('index', 'workflow'))
-  assert.equal(empty.count, 0)
-  assert.deepEqual(decode(page(empty.search, 'workflow')).entries, [])
   put('presets/index.json', index('preset', [...rows, row('extra')]))
   assert.throws(() => buildPages(root), /共享库/)
 })
@@ -136,7 +124,7 @@ test('static build includes only reachable assets and refuses extra files in its
   const target = join(root, 'community/.public')
   const files = readdirSync(target, { recursive: true, withFileTypes: true })
     .filter((item) => item.isFile()).map((item) => item.name)
-  assert.equal(files.length, 10)
+  assert.equal(files.length, 7)
   assert.deepEqual(readdirSync(join(target, 'previews')), [sha(image) + '.webp'])
   assert.deepEqual(readdirSync(join(target, 'pages/presets')).sort(), [dir.search + '.isidx', 'index.isidx'])
   put('community/.public/secret', 'unlisted')

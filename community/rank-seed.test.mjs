@@ -29,13 +29,11 @@ function fixture(t) {
   const db = new DatabaseSync(':memory:')
   t.after(() => db.close())
   db.exec(schema)
-  for (const folder of ['presets', 'workflows', 'community']) mkdirSync(join(root, folder))
+  for (const folder of ['presets', 'community']) mkdirSync(join(root, folder))
   function publish(preset) {
-    for (const [kind, entries] of Object.entries({ preset, workflow: [] })) {
-      const index = { format: 'ImageStrideHub', version: 1, kind, entries }
-      writeFileSync(join(root, kind + 's', 'index.json'), JSON.stringify(index))
-    }
-    const allowed = { preset: preset.map(key).sort(), workflow: [] }
+    const index = { format: 'ImageStrideHub', version: 1, kind: 'preset', entries: preset }
+    writeFileSync(join(root, 'presets', 'index.json'), JSON.stringify(index))
+    const allowed = { preset: preset.map(key).sort() }
     writeFileSync(join(root, 'community', 'allowlist.json'), JSON.stringify(allowed))
     buildPages(root)
     return buildRankSeed(root)
@@ -94,9 +92,9 @@ test('seed generation refuses stale or unreviewed catalog data', (t) => {
   const { root, publish } = fixture(t)
   publish([entry('lead')])
   const list = join(root, 'community', 'allowlist.json')
-  writeFileSync(list, JSON.stringify({ preset: ['unreviewed.1'], workflow: [] }))
+  writeFileSync(list, JSON.stringify({ preset: ['unreviewed.1'] }))
   assert.throws(() => buildRankSeed(root), /未审核/)
-  writeFileSync(list, JSON.stringify({ preset: [], workflow: [] }))
+  writeFileSync(list, JSON.stringify({ preset: [] }))
   assert.throws(() => buildRankSeed(root), /审核清单/)
   writeFileSync(join(root, 'pages', 'presets', 'index.isidx'), 'bad index')
   assert.throws(() => buildRankSeed(root))
@@ -127,7 +125,7 @@ test('10,000 items use bounded SQL statements, index-only filtering and a seek i
   function rank(extra) {
     statements.length = 0
     const url = new URL('https://local.invalid/v2/preset?order=rating&catalog=' + catalogs[0].catalog + extra)
-    return rankPage(DB, sha('test'), 'preset', url, allowed)
+    return rankPage(DB, sha('test'), url, allowed)
   }
   const filter = '0'.repeat(2499) + '8'
   const sparse = await rank('&include=' + filter + '&brief=1')
@@ -143,12 +141,4 @@ test('10,000 items use bounded SQL statements, index-only filtering and a seek i
   const last = await rank('&after=-1_9975&include=' + 'f'.repeat(2500))
   assert.deepEqual(last.entries.map(key), items.slice(-24).map(key))
   assert.ok(!('next' in last))
-  const empty = await rankPage(
-    DB,
-    sha('test'),
-    'workflow',
-    new URL('https://local.invalid/v2/workflow?order=downloads&catalog=' + catalogs[1].catalog),
-    new Set(),
-  )
-  assert.deepEqual(empty, { entries: [], rows: {} })
 })

@@ -1,6 +1,6 @@
 -- One installation per resource version. Only a SHA-256 digest identifies it.
 CREATE TABLE IF NOT EXISTS activity (
-  kind TEXT NOT NULL CHECK (kind IN ('preset', 'workflow')),
+  kind TEXT NOT NULL CHECK (kind = 'preset'),
   item TEXT NOT NULL,
   actor TEXT NOT NULL CHECK (length(actor) = 64 AND actor NOT GLOB '*[^0-9a-f]*'),
   downloaded INTEGER NOT NULL DEFAULT 0 CHECK (downloaded IN (0, 1)),

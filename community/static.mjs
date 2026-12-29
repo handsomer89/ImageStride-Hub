@@ -14,7 +14,7 @@ const target = join(service, '.public')
 // Keep just the allowlist in memory, even for catalogs with thousands of previews.
 const contents = buildPages(root, { check: true })
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex')
-for (const [kind, format] of Object.entries({ preset: 'islook', workflow: 'isflow', model: null })) {
+for (const [kind, format] of Object.entries({ preset: 'islook', model: null })) {
   const catalog = kind + 's/index.json'
   const index = readFileSync(join(root, catalog))
   contents.set(catalog, sha(index))

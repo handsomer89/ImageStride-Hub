@@ -44,7 +44,8 @@ export function row(data = {}) {
   return { downloads, likes, ratingCount, ratingSum, liked: Boolean(liked), myRating }
 }
 
-export async function rankPage(DB, actor, kind, url, allowed) {
+export async function rankPage(DB, actor, url, allowed) {
+  const kind = 'preset'
   const query = parameters(url)
   if (!query) return { error: 400 }
   const { order, catalog, position, score, include } = query

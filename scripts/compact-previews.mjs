@@ -57,42 +57,40 @@ async function compact(url) {
 
 if (!check && !lstatSync(output, { throwIfNoEntry: false })) mkdirSync(output)
 assert(lstatSync(output).isDirectory(), output + ' 目录无效')
-for (const kind of ['preset', 'workflow']) {
-  const dir = join(root, kind + 's')
-  assert(lstatSync(dir).isDirectory(), dir + ' 目录无效')
-  const rows = parseHubIndex(read(join(dir, 'index.json'), indexLimit).toString('utf8'), kind)
-  const expected = new Set()
-  for (const { id, version, previewSha256 } of rows) {
-    if (!previewSha256) continue
-    const name = id + '/' + version + '.preview.json'
-    expected.add(name)
-    assert(lstatSync(join(dir, id)).isDirectory(), id + ' 目录无效')
-    const data = read(join(dir, name), 260 * 1024)
-    assert.equal(sha(data), previewSha256, name + ' 摘要不符')
-    total += data.length
-    if (map[previewSha256]) continue
-    const pair = JSON.parse(data)
-    assert(validPreview(pair), name + ' 原预览格式不符')
-    const before = await compact(pair.before)
-    const after = pair.before === pair.after ? before : await compact(pair.after)
-    const encoded = {
-      before: webp + before.bytes.toString('base64'),
-      after: webp + after.bytes.toString('base64'),
-    }
-    assert(validPreview(encoded), name + ' WebP 格式或大小不符')
-    for (const { key, digest, bytes } of [before, after]) {
-      if (!images.has(digest)) {
-        publish(digest + '.webp', bytes)
-        images.add(digest)
-        size += bytes.length
-      }
-      sources.set(key, digest)
-    }
-    map[previewSha256] = { beforeSha256: before.digest, afterSha256: after.digest }
+const dir = join(root, 'presets')
+assert(lstatSync(dir).isDirectory(), dir + ' 目录无效')
+const rows = parseHubIndex(read(join(dir, 'index.json'), indexLimit).toString('utf8'), 'preset')
+const expected = new Set()
+for (const { id, version, previewSha256 } of rows) {
+  if (!previewSha256) continue
+  const name = id + '/' + version + '.preview.json'
+  expected.add(name)
+  assert(lstatSync(join(dir, id)).isDirectory(), id + ' 目录无效')
+  const data = read(join(dir, name), 260 * 1024)
+  assert.equal(sha(data), previewSha256, name + ' 摘要不符')
+  total += data.length
+  if (map[previewSha256]) continue
+  const pair = JSON.parse(data)
+  assert(validPreview(pair), name + ' 原预览格式不符')
+  const before = await compact(pair.before)
+  const after = pair.before === pair.after ? before : await compact(pair.after)
+  const encoded = {
+    before: webp + before.bytes.toString('base64'),
+    after: webp + after.bytes.toString('base64'),
   }
-  for (const name of readdirSync(dir, { recursive: true })) {
-    if (name.endsWith('.preview.json')) assert(expected.has(name.replaceAll('\\', '/')), name + ' 未列入索引')
+  assert(validPreview(encoded), name + ' WebP 格式或大小不符')
+  for (const { key, digest, bytes } of [before, after]) {
+    if (!images.has(digest)) {
+      publish(digest + '.webp', bytes)
+      images.add(digest)
+      size += bytes.length
+    }
+    sources.set(key, digest)
   }
+  map[previewSha256] = { beforeSha256: before.digest, afterSha256: after.digest }
+}
+for (const name of readdirSync(dir, { recursive: true })) {
+  if (name.endsWith('.preview.json')) assert(expected.has(name.replaceAll('\\', '/')), name + ' 未列入索引')
 }
 
 const manifest = Buffer.from(JSON.stringify(map, null, 2) + '\n')

@@ -1,7 +1,7 @@
 -- Apply after schema.sql. All catalog data is public. No installation IDs
 -- or activity records are copied to the ranking tables.
 CREATE TABLE IF NOT EXISTS rank_catalog (
-  kind TEXT PRIMARY KEY CHECK (kind IN ('preset', 'workflow')),
+  kind TEXT PRIMARY KEY CHECK (kind = 'preset'),
   catalog TEXT NOT NULL,
   total INTEGER NOT NULL CHECK (total BETWEEN 0 AND 10000)
 ) WITHOUT ROWID;
@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS rank_catalog (
 -- Staging is keyed by directory position, so a refresh reuses up to 10,000
 -- slots per kind. Partial imports cannot change the currently served pages.
 CREATE TABLE IF NOT EXISTS rank_stage (
-  kind TEXT NOT NULL CHECK (kind IN ('preset', 'workflow')),
+  kind TEXT NOT NULL CHECK (kind = 'preset'),
   position INTEGER NOT NULL CHECK (position BETWEEN 0 AND 9999),
   catalog TEXT NOT NULL,
   item TEXT NOT NULL,
@@ -43,7 +43,7 @@ CREATE INDEX IF NOT EXISTS rank_likes ON rank_items (kind, catalog, like_key, po
 CREATE INDEX IF NOT EXISTS rank_rating ON rank_items (kind, catalog, rating_key, position);
 
 INSERT INTO rank_catalog(kind, catalog, total)
-VALUES ('preset', '', 0), ('workflow', '', 0)
+VALUES ('preset', '', 0)
 ON CONFLICT (kind) DO NOTHING;
 
 -- One UPDATE publishes a kind, including the initial totals backfill. This

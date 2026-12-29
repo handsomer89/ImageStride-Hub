@@ -1,7 +1,8 @@
 import index from './allowlist.json' with { type: 'json' }
 import { rankPage, row } from './rank.mjs'
 
-const allowed = { preset: new Set(index.preset), workflow: new Set(index.workflow) }
+const kind = 'preset'
+const allowed = new Set(index.preset)
 const columns = { download: 'downloaded', like: 'liked', rate: 'rating' }
 const maxBody = 512
 const maxItems = 24
@@ -64,7 +65,7 @@ async function readBody(request) {
   }
 }
 
-function page(url, kind) {
+function page(url) {
   // URLSearchParams encodes commas as %2C. No other parameters, control
   // characters, paths, or encoded item syntax are part of this API.
   if (!url.search.startsWith('?items=') || url.search.length > 7 + maxItems * 58) return fail(400)
@@ -75,12 +76,12 @@ function page(url, kind) {
     keys.some((key) => !keyPattern.test(key))
   )
     return fail(400)
-  if (keys.some((key) => !allowed[kind].has(key))) return fail(404)
+  if (keys.some((key) => !allowed.has(key))) return fail(404)
   return keys
 }
 
-async function listing(DB, actor, kind, sparse, keys) {
-  const eligible = keys ?? index[kind]
+async function listing(DB, actor, sparse, keys) {
+  const eligible = keys ?? index.preset
   if (eligible.length > maxRows) return fail(503)
   // Only the legacy v1 format reads the complete allowlist. Bind it as one
   // JSON value to avoid thousands of SQL parameters.
@@ -98,7 +99,7 @@ async function listing(DB, actor, kind, sparse, keys) {
     .all()
   const rows = sparse ? {} : Object.fromEntries(eligible.map((key) => [key, row()]))
   for (const result of results) {
-    if (!allowed[kind].has(result.item) || (keys && !keys.includes(result.item))) continue
+    if (!allowed.has(result.item) || (keys && !keys.includes(result.item))) continue
     rows[result.item] = row(result)
   }
   return reply({ rows })
@@ -106,11 +107,8 @@ async function listing(DB, actor, kind, sparse, keys) {
 
 async function handle(request, { DB, INSTALL, BURST }) {
   const url = new URL(request.url)
-  const route = /^\/(v1|v2)\/(preset|workflow)$/.exec(url.pathname)
-  if (!route || url.hash) return fail(404)
-  const [, version, kind] = route
-  const sparse = version === 'v2'
-  if (!sparse && url.search) return fail(404)
+  const sparse = url.pathname === '/v2/preset'
+  if (url.hash || (!sparse && (url.pathname !== '/v1/preset' || url.search))) return fail(404)
   const method = request.method
   if (sparse && method !== 'GET') return fail(405, 'GET')
   if (method !== 'GET' && method !== 'POST') return fail(405)
@@ -123,18 +121,18 @@ async function handle(request, { DB, INSTALL, BURST }) {
   if (method === 'GET') {
     if (request.body) return fail(400)
     if (sparse && !url.search.startsWith('?items=')) {
-      const ranked = await rankPage(DB, actor, kind, url, allowed[kind])
+      const ranked = await rankPage(DB, actor, url, allowed)
       return ranked.error ? fail(ranked.error) : reply(ranked)
     }
-    const keys = sparse ? page(url, kind) : undefined
+    const keys = sparse ? page(url) : undefined
     if (keys instanceof Response) return keys
-    return listing(DB, actor, kind, sparse, keys)
+    return listing(DB, actor, sparse, keys)
   }
 
   const input = await readBody(request)
   if (input instanceof Response) return input
   const { item, field, value } = input
-  if (!allowed[kind].has(item)) return fail(404)
+  if (!allowed.has(item)) return fail(404)
   // Only fixed column names from the action map enter SQL. No-op updates do
   // not fire triggers. Revoking a missing vote never creates a record.
   const change = value

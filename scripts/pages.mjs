@@ -1,4 +1,4 @@
-// Run node scripts/pages.mjs after updating the reviewed v1 indexes and preview map.
+// Run node scripts/pages.mjs after updating the reviewed v1 preset index and preview map.
 // --check validates the committed bytes without recompressing them on another Node version.
 import { strict as assert } from 'node:assert'
 import { createHash } from 'node:crypto'
@@ -44,7 +44,8 @@ function decompress(bytes, maxOutputLength) {
   return buffer
 }
 
-function publishPages(root, kind, rows, files, check) {
+function publishPages(root, rows, files, check) {
+  const kind = 'preset'
   // Replacing a Map value preserves the position of the first version of each id.
   const latest = new Map()
   for (const row of rows) {
@@ -52,8 +53,8 @@ function publishPages(root, kind, rows, files, check) {
   }
   const current = [...latest.values()]
   const all = current.concat(rows.filter((row) => latest.get(row.id) !== row))
-  const prefix = 'pages/' + kind + 's/'
-  directory(join(root, 'pages', kind + 's'), !check)
+  const prefix = 'pages/presets/'
+  directory(join(root, prefix), !check)
   const name = prefix + 'index.isidx'
   const path = join(root, name)
   const index = check ? read(path, 2 * 1024 * 1024) : undefined
@@ -115,25 +116,23 @@ export function buildPages(root, { check = false } = {}) {
   }
 
   directory(join(root, 'pages'), !check)
-  for (const kind of ['preset', 'workflow']) {
-    const dir = join(root, kind + 's')
-    directory(dir)
-    const rows = parseHubIndex(read(join(dir, 'index.json')).toString('utf8'), kind)
-    const entries = rows.map(({ kind: _kind, ...entry }) => {
-      if (!entry.previewSha256) return entry
-      if (!previews) {
-        directory(join(root, 'previews'))
-        previews = JSON.parse(read(join(root, 'previews/map.json')).toString('utf8'))
-        assert(previews && typeof previews === 'object' && !Array.isArray(previews), '预览映射无效。')
-      }
-      const pair = previews[entry.previewSha256]
-      assert(pair, entry.id + ' 缺少 WebP 预览映射。')
-      const { beforeSha256, afterSha256 } = pair
-      assert(validPreview({ before: webp(beforeSha256), after: webp(afterSha256) }), entry.id + ' 预览无效。')
-      return { ...entry, beforeSha256, afterSha256 }
-    })
-    publishPages(root, kind, entries, files, check)
-  }
+  const dir = join(root, 'presets')
+  directory(dir)
+  const rows = parseHubIndex(read(join(dir, 'index.json')).toString('utf8'), 'preset')
+  const entries = rows.map(({ kind: _kind, ...entry }) => {
+    if (!entry.previewSha256) return entry
+    if (!previews) {
+      directory(join(root, 'previews'))
+      previews = JSON.parse(read(join(root, 'previews/map.json')).toString('utf8'))
+      assert(previews && typeof previews === 'object' && !Array.isArray(previews), '预览映射无效。')
+    }
+    const pair = previews[entry.previewSha256]
+    assert(pair, entry.id + ' 缺少 WebP 预览映射。')
+    const { beforeSha256, afterSha256 } = pair
+    assert(validPreview({ before: webp(beforeSha256), after: webp(afterSha256) }), entry.id + ' 预览无效。')
+    return { ...entry, beforeSha256, afterSha256 }
+  })
+  publishPages(root, entries, files, check)
   return files
 }
 

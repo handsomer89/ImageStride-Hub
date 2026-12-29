@@ -19,9 +19,10 @@ const suffix =
   'WHERE rank_stage.catalog<>excluded.catalog OR rank_stage.item<>excluded.item OR rank_stage.entry<>excluded.entry;\n'
 const quote = (str) => "'" + str.replaceAll("'", "''") + "'"
 
-function snapshot(root, kind, verified, allowed) {
+function snapshot(root, verified, allowed) {
+  const kind = 'preset'
   const read = (name, part) => {
-    const file = 'pages/' + kind + 's/' + name + '.isidx'
+    const file = 'pages/presets/' + name + '.isidx'
     const bytes = readFileSync(join(root, file))
     assert.equal(createHash('sha256').update(bytes).digest('hex'), verified.get(file), file)
     const text = brotliDecompressSync(bytes, { maxOutputLength: 2 * 1024 * 1024 })
@@ -79,13 +80,9 @@ export function buildRankSeed(root = dirname(service)) {
   const verified = buildPages(root, { check: true })
   const list = JSON.parse(readFileSync(join(root, 'community', 'allowlist.json'), 'utf8'))
   const statements = [schema]
-  const catalogs = []
-  for (const kind of ['preset', 'workflow']) {
-    const directory = snapshot(root, kind, verified, new Set(list[kind]))
-    append(statements, directory)
-    catalogs.push(directory)
-  }
-  return { sql: statements.join('\n'), catalogs }
+  const directory = snapshot(root, verified, new Set(list.preset))
+  append(statements, directory)
+  return { sql: statements.join('\n'), catalogs: [directory] }
 }
 
 if (process.argv[1] && !relative(process.argv[1], script)) {
